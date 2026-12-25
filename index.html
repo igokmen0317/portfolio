@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ilhan Gokmen</title>
+<meta name="description" content="Ilhan Gokmen, Master 1 Informatique à La Rochelle : extraction de documents, qualité des données et agents IA.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c2027);--ink:light-dark(#16292f,#e6f0f1);--soft:light-dark(#4b626a,#a5bdc3);--pale:light-dark(#eaf2f3,#12303a);--line:light-dark(#cbdcdf,#28505c);--petrol:#12495a;--teal:light-dark(#12495a,#9fd3dd);--amber:#f0a63a;--warn:light-dark(#8a4b00,#ffc46b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(30px,4.6vw,46px);line-height:1.06;font-weight:800;letter-spacing:-.02em;text-wrap:balance;color:var(--teal)}
+h3{font-size:20px;line-height:1.25;font-weight:700}
+a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1180px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--pale);color:var(--ink);padding:22px max(5vw,20px) clamp(44px,6vw,80px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:600;font-size:16px;margin-bottom:clamp(28px,5vw,64px)}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}nav a:first-child{margin-right:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:center}
+h1{font-size:clamp(38px,5.4vw,60px);line-height:1.02;font-weight:800;letter-spacing:-.03em;text-wrap:balance;color:var(--teal)}
+.hero>div>p{margin-top:20px;font-size:19px;max-width:33em}
+.avail{border-left:4px solid var(--amber);padding-left:16px;margin-top:28px!important;font-size:17px!important}
+.avail b{display:block;font-size:19px;color:var(--teal)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acts a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--petrol);color:#fff}
+.acts a+a{background:var(--bg);color:var(--teal)}
+.sch{background:var(--petrol);color:#fff;border-radius:18px;padding:clamp(16px,2.4vw,28px);display:grid;gap:26px;font-weight:700;font-size:18px}
+.sch li{position:relative;background:#1c5d71;border-radius:10px;padding:13px 16px}.sch small{display:block;font-weight:500;font-size:14px;color:#b9dbe2}
+.sch li:not(:last-child):after{content:"";position:absolute;left:50%;top:100%;width:3px;height:26px;background:var(--amber)}
+.sch .tri,.sch .fin{display:grid;gap:8px;background:none;padding:0}.sch .tri{grid-template-columns:repeat(3,1fr)}.sch .fin{grid-template-columns:1fr 1.5fr}
+.sch span{background:#1c5d71;border-radius:10px;padding:12px 10px;font-size:16px;line-height:1.3}.sch .fin span{background:#d9ecef;color:#12303a}.sch .fin span+span{background:var(--amber);color:#1d1503}
+.demo{background:#0c3745;border-radius:16px;padding:16px;color:#fff}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.tabs button{font:600 15px/1.2 Figtree,sans-serif;min-height:46px;border:0;border-radius:8px;background:#174f60;color:#e4f0f2;cursor:pointer;padding:6px}
+.tabs button[aria-pressed=true]{background:#fff;color:#12495a}
+.paper{background:#fdfdfb;color:#22323a;border-radius:4px;padding:22px 24px 24px;font-size:16px;line-height:1.7;box-shadow:0 14px 30px #0005}
+.paper .h{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid #22323a;padding-bottom:8px;margin-bottom:12px;font-weight:700}
+.paper .h span:last-child{font-weight:500;color:#5a6a70}
+.paper strong{display:block;font-size:17px;margin-bottom:8px}
+.paper mark{background:#ffdf9f;color:inherit;padding:1px 4px;border-radius:3px;font-weight:600}
+.role{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:8px clamp(20px,4vw,56px)}.role div p:first-child{margin-top:0}
+.dt{margin:clamp(36px,5vw,60px) 0 16px}.dt h3{font-size:clamp(23px,3vw,30px);color:var(--teal)}.dt p{margin-top:6px;color:var(--soft)}
+.run{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,3vw,36px);align-items:start}.lab{font-weight:700;margin-bottom:10px}
+.etapes{counter-reset:e;display:grid;gap:18px}.etapes li{counter-increment:e;display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;position:relative}
+.etapes li:before{content:counter(e);width:32px;height:32px;border-radius:50%;background:#d9ecef;color:#0c3745;font-weight:700;display:grid;place-items:center}.etapes li:not(:last-child):after{content:"";position:absolute;left:15px;top:38px;bottom:-12px;width:2px;background:#3d7180}
+.etapes b{display:block;font-size:18px;line-height:1.35;margin-top:3px}.etapes p{color:#cfe3e7;font-size:16px}
+.cons{background:#174f60;border-radius:8px;padding:12px 16px;margin-top:8px;font-size:16px;line-height:1.5}.cons span{display:block;padding:3px 0;color:#cfe3e7}.cons .hi{background:#ffdf9f;color:#1d1503;font-weight:600;border-radius:4px;padding:5px 9px;margin:3px -9px}
+.rep{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.rep span{background:#174f60;border-radius:8px;padding:8px 14px;font-weight:700;font-variant-numeric:tabular-nums}.rep small{display:block;font-size:14px;font-weight:500;color:#b5d3d9}
+.verd{display:inline-block;margin-top:8px;border-radius:8px;padding:8px 14px;background:#d9ecef;color:#0c3745;font-weight:700}.verd.w{background:var(--amber);color:#1d1503}
+@media(max-width:800px){.run,.role{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:1fr 1fr}}
+.out{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.out div{background:#174f60;border-radius:8px;padding:10px 14px}
+.out dt{font-size:14px;color:#b5d3d9}.out dd{font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.out .v{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;background:#d9ecef;color:#0c3745}
+.out .v dt{color:inherit;font-weight:700;font-size:17px}.out .v dd{font-weight:500;font-size:15px}
+.out .v.w{background:var(--amber);color:#1d1503}
+.note{font-size:14px;color:#b5d3d9;margin-top:12px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav{gap:4px 18px}nav a[href="#choix"]{display:none}nav a:first-child{width:100%}.paper{padding:16px}}
+</style>
+<header class="top"><div class="in">
+<nav aria-label="Navigation"><a href="#accueil">Ilhan Gokmen</a><a href="#hiitch">Hiitch</a><a href="#choix">Mes choix</a><a href="#xiatech">Xiatech</a><a href="#vigie">Vigie</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+<div class="hero" id="accueil">
+<div>
+<h1>Je rends les documents et les données fiables avec l'IA</h1>
+<p>Je m'appelle Ilhan Gokmen. Je suis en Master 1 Informatique, parcours Ingénierie des Données, à La Rochelle Université.</p>
+<p class="avail"><b>Je cherche un stage dès le 12 avril 2027</b>8 à 12 semaines, avec une alternance possible dès juillet 2027</p>
+<div class="acts"><a href="#hiitch">Voir mes projets</a><a href="https://github.com/igokmen0317">GitHub</a></div>
+</div>
+<ol class="sch" aria-label="Schéma de l'outil Hiitch"><li><small>Entrée</small>Attestation scannée</li><li><small>Lecture</small>Contrôle de l'image, puis OCR</li><li class="tri"><span><small>Tri</small>Clustering</span><span><small>Extraction</small>LLM local</span><span><small>Contrôle</small>Règles</span></li><li class="fin"><span>Accepté</span><span>À relire par une personne</span></li></ol>
+</div></div></header>
+
+<style>
+.lead{font-size:20px;max-width:38em;margin-top:18px;color:var(--soft)}
+.fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,4vw,56px);margin:clamp(28px,4vw,48px) 0}
+.fig div{border-top:3px solid var(--teal);padding-top:14px}
+.fig b{display:block;font-size:clamp(24px,5vw,56px);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--teal)}
+.fig span{display:block;margin-top:8px;color:var(--soft);line-height:1.4}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+.steps{counter-reset:s;margin-top:18px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding-bottom:20px;position:relative}
+.steps li:before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--petrol);color:#fff;font-weight:700;display:grid;place-items:center}
+.steps li:not(:last-child):after{content:"";position:absolute;left:16px;top:38px;bottom:4px;width:2px;background:var(--line)}
+.steps b{display:block}
+.dh{margin-bottom:14px}.txt p{margin-top:14px;max-width:36em}.stack{margin-top:22px!important;font-weight:600;color:var(--teal)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.fig{gap:0 14px}.fig span{font-size:15px}}
+</style>
+<section class="band" id="hiitch"><div class="in">
+<h2>Lire 1&nbsp;200 attestations sans les ouvrir une par une</h2>
+<p class="lead">Stage chez Hiitch, à Niort, d'avril à juin 2026. L'entreprise édite un logiciel pour les bailleurs sociaux, qui doivent vérifier l'assurance de leurs locataires.</p>
+<div class="fig"><div><b>1&nbsp;199</b><span>documents sur 1&nbsp;200 traités sans erreur au dernier test</span></div><div><b>~3&nbsp;s</b><span>par document, contre 3 min à la main</span></div><div><b>0</b><span>document envoyé à l'extérieur, tout tourne sur place</span></div></div>
+<div class="role txt"><h3>Mon rôle</h3><div><p>J'ai conçu l'outil seul, du premier essai jusqu'à l'API qui le rend utilisable. Il lit le document, reconnaît sa famille, en extrait les dates, puis vérifie le résultat.</p>
+<p>Le plus délicat était de savoir quand l'outil se trompe. J'ai donc écrit des règles de validation : l'outil traite seul les cas clairs et demande une relecture pour les autres.</p>
+<p>J'ai aussi fait le choix de tout exécuter sur place, parce que ces documents contiennent des données personnelles.</p>
+<p class="stack">Python, FastAPI, OCR, OpenCV, LLM local avec Ollama, embeddings, ACP, clustering</p></div></div>
+<div class="dt"><h3>Suivez une attestation, étape par étape</h3><p>Choisissez un document. La consigne envoyée au modèle change selon sa famille.</p></div>
+<section class="demo" aria-label="Démonstration">
+<div class="tabs" id="tabs"></div>
+<div class="run"><div><p class="lab">Le document</p><div class="paper" id="paper"></div></div>
+<ol class="etapes" id="etapes" aria-live="polite"></ol></div>
+<p class="note">Documents inventés, consignes simplifiées et résultats préparés à l'avance.</p>
+</section></div></section>
+
+<style>
+.why{background:var(--petrol);color:#fff}.why h2{color:#fff}.why .lead{color:#cfe3e7}
+.cas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:clamp(26px,4vw,44px)}
+.cas li{display:grid;grid-template-rows:auto 1fr auto;gap:12px}.cas h3{font-size:19px}
+.cas q{quotes:none;display:block;background:#fdfdfb;color:#22323a;border-radius:4px;padding:16px 18px;font-size:16px}.cas mark{background:#ffdf9f;color:inherit;font-weight:700;padding:1px 4px;border-radius:3px}
+.cas p{font-size:16px;color:#cfe3e7}.cas p b{display:block;color:#fff;font-size:18px}
+.map{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(26px,5vw,64px);align-items:center;margin-top:clamp(44px,6vw,76px)}
+.map h2{font-size:clamp(27px,3.6vw,38px)}.map p{margin-top:14px;color:#cfe3e7}
+#carte{display:block;width:100%;background:#0c3745;border-radius:16px;touch-action:manipulation;cursor:crosshair}
+#carte text{font:600 13px Figtree,sans-serif;fill:#d9ecef}#res{margin-top:16px;background:#d9ecef;color:#0c3745!important;border-radius:8px;padding:12px 16px;min-height:76px}#res b{display:block;font-size:18px}
+.cx{margin-top:clamp(40px,6vw,72px)}.cx li{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:6px clamp(20px,4vw,56px);border-top:1px solid #3d7180;padding:20px 0}.cx h3{font-size:20px}.cx small{display:block;font-size:15px;font-weight:500;color:#b5d3d9;margin-top:3px}.cx p{color:#e4f0f2;max-width:42em}
+.end2{border-left:4px solid var(--amber);padding-left:18px;margin-top:28px;max-width:44em}.why .end2 b{display:block;font-size:19px}
+@media(max-width:800px){.cas,.map{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.cx li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band why" id="choix"><div class="in">
+<h2>Le vrai problème : chaque assureur écrit ses dates à sa façon</h2>
+<p class="lead">Une seule consigne donnée au modèle ne suffisait pas. La règle juste pour un assureur donnait une mauvaise année chez un autre.</p>
+<ul class="cas">
+<li><h3>Tout est écrit</h3><q>Garantie valable du 01/03/2026 au <mark>28/02/2027</mark>.</q><p><b>Lire la date</b>Le cas simple, traité par la consigne générale.</p></li>
+<li><h3>La fin n'est pas écrite</h3><q>Valable à compter du <mark>01/01/2026</mark>, pour <mark>l'année en cours</mark>.</q><p><b>Prendre la fin de l'année</b>Fin déduite : 31/12/2026.</p></li>
+<li><h3>L'année manque</h3><q>Renouvelable au <mark>1er avril</mark>. Fait le 29/01/2026.</q><p><b>Prendre le prochain 1er avril</b>Fin calculée depuis la signature : 01/04/2026.</p></li>
+</ul>
+<div class="map">
+<div><svg id="carte" viewBox="0 0 520 400" role="img" aria-label="Carte de documents regroupés par ressemblance. Un nouveau document est relié à ses sept voisins les plus proches."></svg><p class="note">Illustration avec des points inventés. Touchez la carte pour déplacer le nouveau document.</p></div>
+<div><h2>Ma solution : reconnaître la famille avant de lire</h2><p>Chaque attestation est placée sur une carte, près de celles qui lui ressemblent. Ses sept voisins indiquent sa famille, et donc la consigne à donner au modèle.</p><p>J'ai obtenu une dizaine de groupes pour trois consignes. L'un d'eux rassemble à 98&nbsp;% les documents d'un même assureur, celui qui n'écrit pas l'année.</p><p id="res" aria-live="polite"></p></div>
+</div>
+<ul class="cx">
+<li><h3>Des embeddings<small>768 nombres par document</small></h3><p>L'OCR abîme les mots : «&nbsp;maaf&nbsp;» peut devenir «&nbsp;m a a f&nbsp;». Chercher le nom de l'assureur ne suffit donc pas. Un embedding résume tout le texte et rapproche deux documents écrits de la même façon. Le modèle tourne en local, comme le reste.</p></li>
+<li><h3>Une ACP<small>Moins de dimensions</small></h3><p>Elle garde les différences qui comptent et retire une partie du bruit. Elle permet aussi de voir les groupes à l'écran, et de vérifier qu'ils ont un sens.</p></li>
+<li><h3>Un clustering hiérarchique<small>Distance cosinus, lien moyen</small></h3><p>J'ignorais combien de familles existaient. L'arbre des regroupements aide à choisir ce nombre au lieu de le fixer à l'aveugle. Je l'ai comparé à k-means, à plusieurs distances et à HDBSCAN, qui peut laisser des documents hors de tout groupe.</p></li>
+<li><h3>Sept voisins<small>Pour chaque nouveau document</small></h3><p>Pas besoin de recalculer tous les groupes à chaque arrivée. Et un seul voisin atypique ne suffit pas à choisir la mauvaise famille.</p></li>
+</ul>
+<p class="end2"><b>Ce qui restait difficile</b>L'OCR lit parfois «&nbsp;ter&nbsp;» au lieu de «&nbsp;1er&nbsp;», et certaines formulations sont rares. C'est pour cela que les règles de validation envoient les cas douteux à une personne.</p>
+</div></section>
+
+<style>
+.x{background:var(--pale)}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4vw,52px);align-items:center;margin:clamp(28px,4vw,48px) 0}
+.flow>*{position:relative}
+.flow>*:not(:last-child):after{content:"→";position:absolute;right:calc(clamp(28px,4vw,52px)*-.5);top:50%;transform:translate(50%,-50%);font-size:26px;font-weight:700;color:var(--teal)}
+.src{background:var(--bg);border-radius:12px;padding:20px}.src li{padding:7px 0}.src li+li{border-top:1px solid var(--line)}
+.agent{background:var(--petrol);color:#fff;border-radius:12px;padding:26px 20px;text-align:center}.agent b{display:block;font-size:22px;line-height:1.2}
+.dec{display:grid;gap:10px}.dec li{background:var(--bg);border-radius:12px;padding:14px 18px}.dec b{display:block}.dec li:last-child{background:var(--amber);color:#1d1503}
+.bars{display:grid;gap:12px;margin-top:18px}.bars div{display:grid;grid-template-columns:112px minmax(0,1fr) 72px;gap:12px;align-items:center}
+.bars span,.bars b{white-space:nowrap}.bars i{display:block;height:20px;border-radius:5px;background:#8fb3bb}.bars div+div i{background:var(--amber)}.bars b{font-size:20px;text-align:right}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr);gap:44px}.flow>*:not(:last-child):after{content:"↓";right:50%;top:auto;bottom:-42px;transform:translateX(50%)}}
+</style>
+<section class="band x" id="xiatech"><div class="in">
+<h2>Un agent qui sait quand il ne doit pas décider seul</h2>
+<p class="lead">Data Hygiene Watchdog, projet d'étude mené avec l'entreprise Xiatech, dans une équipe de 4, d'octobre à décembre 2026.</p>
+<div class="flow">
+<ul class="src"><li>Caisses</li><li>Site web</li><li>Clients</li><li>Produits</li></ul>
+<div class="agent"><b>Agent de contrôle</b>passe chaque jour, avant l'entrée en base</div>
+<ul class="dec"><li><b>Corriger</b>L'erreur est claire et la correction sûre.</li><li><b>Mettre en quarantaine</b>La donnée est bloquée, sans être perdue.</li><li><b>Demander à une personne</b>Le cas est ambigu : l'agent explique et attend.</li></ul>
+</div>
+<div class="cols">
+<div><h3>Données justes, sur 28 jours simulés</h3><div class="bars"><div><span>Avant l'agent</span><i style="width:91%"></i><b>91 %</b></div><div><span>Après l'agent</span><i></i><b>100 %</b></div></div>
+<p style="margin-top:20px">Les 20 anomalies placées dans la simulation ont été détectées, sans correction erronée : doublons, valeurs manquantes, références inconnues, colonnes renommées, lots absents.</p></div>
+<div class="txt"><h3>Mon rôle</h3><p>J'étais chargé de l'agent : son code en Python, ses instructions et ses règles de décision.</p><p>Mes coéquipiers ont développé le serveur MCP, seul accès de l'agent à la base, ainsi que l'API et l'interface.</p><p class="stack">Python, Google ADK, MCP, PostgreSQL, Scrum</p></div>
+</div></div></section>
+
+<style>
+.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin:clamp(28px,4vw,48px) 0}
+.vg figure{margin:0}.vg img{display:block;width:100%;height:auto;border-radius:16px}.vg figcaption{margin-top:12px;font-size:15px;color:var(--soft)}
+.zn{margin-top:14px}.zn li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:13px 0;border-top:1px solid var(--line)}
+.zn b{font-size:20px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--teal)}.zn small{grid-column:1/-1;font-size:15px;color:var(--soft)}
+@media(max-width:760px){.vg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="vigie"><div class="in">
+<h2>Un agent qui n'écrit jamais un chiffre lui-même</h2>
+<p class="lead">Vigie, projet personnel, décembre 2026. L'outil étudie des images satellite de la côte de Charente-Maritime et rédige de courtes enquêtes sur son évolution.</p>
+<div class="vg">
+<figure><img src="coubre.jpg" width="900" height="715" alt="Image satellite de la côte ouest : océan à gauche, plage au centre, forêt à droite. La limite de végétation de 2026 est plus à l'intérieur des terres que celle de 2018."><figcaption>Côte ouest, limite de la végétation : en blanc le 01/09/2018, en jaune le 04/09/2026. Contient des données Copernicus Sentinel modifiées.</figcaption></figure>
+<div><h3>Évolution mesurée, de 2018 à 2026</h3><ul class="zn">
+<li>Nord<b>−5,6 m/an</b><small>Recul</small></li>
+<li>Côte ouest<b>−4,2 m/an</b><small>Recul</small></li>
+<li>Pointe de la Coubre<b>−0,1 m/an</b><small>Aucun changement visible, alors que le Cerema mesurait un fort recul de 2010 à 2018. Cet écart reste inexpliqué.</small></li>
+<li>Plage témoin<b>+0,6 m/an</b><small>Aucun changement visible</small></li>
+</ul></div>
+</div>
+<div class="cols">
+<div class="txt"><h3>Le code mesure, l'agent vérifie</h3><p>L'agent écarte les mauvaises images, choisit les contrôles et explique le résultat. Le code remplit les valeurs et bloque tout chiffre sans preuve. Chaque étape est enregistrée et peut être rejouée.</p><p class="stack">Python, Sentinel-2, agent LLM, Pydantic, DuckDB, MapLibre</p></div>
+<div class="txt"><h3>Un seul agent suffit</h3><p>Sur 20 cas piégés simulés, un agent, cinq agents et de simples règles ont tous réussi 20 cas. J'ai donc gardé la version à un agent. Ce test ne prouve pas que l'IA fait mieux que les règles, car les pièges suivent les mêmes limites qu'elles.</p></div>
+</div></div></section>
+
+<style>
+.list{margin-top:clamp(24px,4vw,44px);border-top:2px solid var(--teal)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:6px clamp(20px,4vw,56px);padding:26px 0;border-bottom:1px solid var(--line)}
+.list h3{font-size:23px}.list small{display:block;font-size:15px;color:var(--soft);margin-top:4px}.list .stack{margin-top:10px!important}.list a{font-weight:700;color:var(--teal);display:inline-block;padding:10px 0}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px clamp(20px,4vw,48px);margin-top:28px}.sk dt{font-weight:700}.sk dd{color:var(--soft);margin-top:4px}
+@media(max-width:680px){.list li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band x" id="projets"><div class="in">
+<h2>Autres projets</h2>
+<ul class="list">
+<li><div><h3>Veille réglementaire automatisée</h3><small>Logement social, juin 2026</small></div><div><p>Le Journal officiel publie régulièrement des textes qui concernent les bailleurs sociaux. Cette chaîne les collecte, les fait analyser par un modèle local, les range en base et envoie une alerte par email et Slack.</p><p class="stack">n8n, Python, LLM local, PostgreSQL</p></div></li>
+<li><div><h3>Cybersecurity-360</h3><small>Équipe de 4</small></div><div><p>Une application pour explorer les cyberattaques dans le monde : carte, tableau de bord Power BI, modèle de pertes financières et assistant qui répond aux questions.</p><p class="stack">Python, Flask, scikit-learn, Power BI</p><a href="https://github.com/mhamlaoui/CyberSecurity360">Voir le code</a></div></li>
+<li><div><h3>Diabète Intelligent</h3><small>Équipe de 3</small></div><div><p>Préparation des données, comparaison de plusieurs modèles de machine learning et chatbot.</p><p class="stack">pandas, scikit-learn, NLP</p></div></li>
+</ul>
+<dl class="sk">
+<div><dt>Données</dt><dd>SQL, PostgreSQL, MongoDB, ETL, qualité des données</dd></div>
+<div><dt>IA</dt><dd>LLM, RAG, agents, OCR, scikit-learn, PyTorch</dd></div>
+<div><dt>Restitution</dt><dd>Power BI, DAX, Power Query, Excel, Plotly</dd></div>
+<div><dt>Outils</dt><dd>Python, FastAPI, Git, Docker, Linux</dd></div>
+</dl></div></section>
+
+<style>
+.end{background:var(--petrol);color:#fff}.end h2{color:#fff}.end .cols{align-items:end}
+.end p{margin-top:16px;color:#d5e7ea;max-width:34em}.mail{display:inline-block;margin-top:24px;font-size:clamp(20px,3.6vw,34px);font-weight:800;text-decoration-color:var(--amber);text-decoration-thickness:4px;overflow-wrap:anywhere}
+.path li{padding:14px 0;border-top:1px solid #3d7180}.path b{display:block}.path span{color:#d5e7ea}
+</style>
+<footer class="band end" id="contact"><div class="in cols">
+<div><h2>Parlons de votre sujet</h2><p>Un stage de 12 semaines à partir du 12 avril 2027 peut servir de premier périmètre, avant une alternance en Master 2.</p><a class="mail" href="mailto:igokmen0317@gmail.com">igokmen0317@gmail.com</a></div>
+<ul class="path"><li><b>Master Informatique, Ingénierie des Données</b><span>La Rochelle Université, 2026 - 2028</span></li><li><b>Licence Informatique</b><span>La Rochelle Université, 2023 - 2026</span></li><li><b>Langues</b><span>Français, turc courant, anglais B2</span></li></ul>
+</div></footer>
+
+<script>{
+const D=[
+{n:'Date écrite',a:'Garantie Océane',r:'Contrat 0042',b:'Garantie valable du 1er mars 2026 au <mark>28 février 2027</mark>.<br>Fait le 10 février 2026.',
+f:'Famille courante',fp:'Ses voisins écrivent la date de fin en entier.',c:'Consigne générale',k:['Cherche « valable jusqu\'au », « échéance le » ou « au ».','<i>Recopie la date de fin telle qu\'elle est écrite.</i>','Si elle est absente, réponds « vide ». N\'invente rien.'],
+s:'01/03/2026',e:'28/02/2027',q:'La fin est après le début et la signature.',v:'Accepté : 28/02/2027'},
+{n:'Année civile',a:'Mutuelle des Dunes',r:'Contrat 0107',b:'Contrat valable à compter du <mark>1er janvier 2026</mark>, pour <mark>l\'année en cours</mark>.<br>Renouvelable par tacite reconduction au 1er janvier.<br>Fait le 12 décembre 2025.',
+f:'Famille « année civile »',fp:'Ses voisins donnent une année d\'assurance, sans date de fin.',c:'Consigne « année civile »',k:['Trouve la date de début du contrat.','<i>Si elle tombe un 1er janvier et que la validité est annuelle, la fin est le 31 décembre.</i>','N\'utilise pas la date de renouvellement.'],
+s:'01/01/2026',e:'31/12/2026',q:'La fin est après le début et la signature.',v:'Accepté : 31/12/2026'},
+{n:'Année manquante',a:'Assurances du Phare',r:'Contrat 0318',b:'Contrat à effet du 25 octobre 2024, renouvelable au <mark>1er avril</mark>.<br>Fait le <mark>29 janvier 2026</mark>.',
+f:'Famille « année manquante »',fp:'Ses voisins donnent un jour et un mois, sans année.',c:'Consigne « année manquante »',k:['Trouve la date de signature.','<i>Donne seulement le jour et le mois de l\'échéance.</i>','Ne devine pas l\'année.'],
+s:'25/10/2024',e:'01/04',q:'Le code cherche le premier 1er avril après la signature du 29/01/2026.',v:'Accepté : 01/04/2026'},
+{n:'Cas douteux',a:'Horizon Habitat',r:'Contrat 0533',b:'Contrat ayant pris effet le 15 janvier 2026.<br>Ce contrat est en cours à la date d\'édition.<br>Fait le 3 février 2026.',
+f:'Famille courante',fp:'Ses voisins écrivent la date de fin, mais pas lui.',c:'Consigne générale',k:['Cherche « valable jusqu\'au », « échéance le » ou « au ».','Recopie la date de fin telle qu\'elle est écrite.','<i>Si elle est absente, réponds « vide ». N\'invente rien.</i>'],
+s:'15/01/2026',e:'Vide',q:'Sans date de fin, l\'outil ne décide pas.',v:'À relire par une personne',w:1}];
+const $=i=>document.getElementById(i);
+const show=i=>{const d=D[i];
+$('tabs').innerHTML=D.map((x,j)=>`<button type="button" id="doc${j}" aria-pressed="${j===i}">${x.n}</button>`).join('');
+$('paper').innerHTML=`<div class="h"><span>${d.a}</span><span>${d.r}</span></div><strong>Attestation d'assurance habitation</strong>${d.b}`;
+$('etapes').innerHTML=`<li><div><b>${d.f}</b><p>${d.fp}</p></div></li>
+<li><div><b>${d.c}</b><div class="cons">${d.k.map(t=>t.startsWith('<i>')?`<span class="hi">${t.slice(3,-4)}</span>`:`<span>${t}</span>`).join('')}</div></div></li>
+<li><div><b>Réponse du modèle</b><div class="rep"><span><small>Début</small>${d.s}</span><span><small>Fin</small>${d.e}</span></div></div></li>
+<li><div><b>Vérification</b><p>${d.q}</p><span class="verd ${d.w?'w':''}">${d.v}</span></div></li>`;
+D.forEach((_,j)=>$('doc'+j).onclick=()=>{show(j);$('doc'+j).focus({preventScroll:true})})};
+show(2);
+}
+{const G=[[110,95,0],[205,70,0],[95,215,0],[190,175,0],[290,120,0],[150,325,1],[255,300,1],[345,235,0],[440,110,2],[452,300,1]];
+const T=[['Consigne générale','Lire la date de fin telle qu\'elle est écrite.','#8fc3cf'],['Consigne «&nbsp;année civile&nbsp;»','Prendre le 31 décembre de l\'année assurée.','#fff'],['Consigne «&nbsp;année manquante&nbsp;»','Chercher la prochaine échéance après la signature.','#f0a63a']];
+let r=7;const rnd=()=>(r=r*16807%2147483647)/2147483647,P=[];
+G.forEach(([x,y,t])=>{for(let i=0;i<15;i++){const a=rnd()*6.283,d=30*Math.sqrt(rnd());P.push([x+a*0+Math.cos(a)*d,y+Math.sin(a)*d,t])}});
+const c=document.getElementById('carte'),out=document.getElementById('res');
+const put=(x,y)=>{const n=P.map(p=>[...p,Math.hypot(p[0]-x,p[1]-y)]).sort((a,b)=>a[3]-b[3]).slice(0,7),v=[0,0,0];n.forEach(p=>v[p[2]]++);const t=v.indexOf(Math.max(...v)),left=x>390;
+c.innerHTML=n.map(p=>`<line x1="${x}" y1="${y}" x2="${p[0]}" y2="${p[1]}" stroke="#fff" stroke-width="1.5" opacity=".75"/>`).join('')+P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${T[p[2]][2]}"/>`).join('')+`<rect x="${x-9}" y="${y-12}" width="18" height="24" rx="2" fill="#ff6b57" stroke="#fff" stroke-width="2"/><text x="${left?x-16:x+16}" y="${y+4}" text-anchor="${left?'end':'start'}" stroke="#0c3745" stroke-width="4" paint-order="stroke">Nouveau document</text>`;
+out.innerHTML=`<b>${T[t][0]}</b>${T[t][1]} ${v[t]} voisins sur 7.`};
+c.addEventListener('click',e=>{const b=c.getBoundingClientRect();put((e.clientX-b.left)*520/b.width,(e.clientY-b.top)*400/b.height)});put(398,140)}
+</script>
+</body>
+</html>
