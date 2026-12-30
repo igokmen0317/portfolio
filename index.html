@@ -1,123 +1,476 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ilhan Gokmen, portfolio data et IA</title>
-<meta name="description" content="Ilhan Gokmen, Master 1 Informatique à La Rochelle. Stage data dès le 12 avril 2027 : extraction de documents, qualité des données et agents IA.">
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ilhan Gokmen, stage data dès le 12 avril 2027</title>
+<meta name="description" content="Master 1 Informatique à La Rochelle. Chez Hiitch, mon outil a bien lu ou signalé 786 attestations d'assurance sur 790, en environ 3 secondes chacune.">
+<link rel="canonical" href="https://igokmen0317.github.io/portfolio/">
+<link rel="preload" href="polices/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="polices/ibm-plex-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#16181c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://igokmen0317.github.io/portfolio/">
+<meta property="og:title" content="Ilhan Gokmen, stage data dès le 12 avril 2027">
+<meta property="og:description" content="Chez Hiitch, mon outil a bien lu ou signalé 786 attestations d'assurance sur 790, en environ 3 secondes chacune, contre 3 minutes à la main.">
+<meta property="og:image" content="https://igokmen0317.github.io/portfolio/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ilhan Gokmen cherche un stage data dès le 12 avril 2027. Temps par attestation : 3 minutes à la main, environ 3 secondes avec son outil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ilhan Gokmen, stage data dès le 12 avril 2027">
+<meta name="twitter:description" content="Chez Hiitch, mon outil a bien lu ou signalé 786 attestations d'assurance sur 790, en environ 3 secondes chacune, contre 3 minutes à la main.">
+<meta name="twitter:image" content="https://igokmen0317.github.io/portfolio/apercu.png">
+<script>document.documentElement.className='js'</script>
 <style>
 @font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(polices/ibm-plex-sans-latin-400-normal.woff2)}
 @font-face{font-family:"IBM Plex Sans";font-weight:500;font-display:swap;src:url(polices/ibm-plex-sans-latin-500-normal.woff2)}
 @font-face{font-family:"IBM Plex Sans";font-weight:600;font-display:swap;src:url(polices/ibm-plex-sans-latin-600-normal.woff2)}
 @font-face{font-family:"IBM Plex Sans";font-weight:700;font-display:swap;src:url(polices/ibm-plex-sans-latin-700-normal.woff2)}
 @font-face{font-family:"IBM Plex Mono";font-weight:500;font-display:swap;src:url(polices/ibm-plex-mono-latin-500-normal.woff2)}
-:root{--fond:#16181c;--pose:#20232a;--encre:#f3f0e6;--gris:#b3b8c2;--trait:#3d424d;--papier:#f6f3ea;--nuit:#1b1e24;--moyen:#5a606c;--jaune:#f4e06d;--corail:#ff8f70;--sortie:cubic-bezier(.23,1,.32,1)}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;color-scheme:dark;background:var(--fond);color:var(--encre);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+:root{--fond:#16181c;--pose:#20232a;--encre:#f3f0e6;--gris:#b3b8c2;--ligne:#3d424d;--papier:#f6f3ea;--nuit:#1b1e24;--moyen:#515763;--trait:#cbc6b6;--jaune:#f4e06d;--corail:#ff8f70;--focus:#2f6fd6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.25rem}
+body{margin:0;color-scheme:dark;background:var(--fond);color:var(--encre);font:1.0625rem/1.55 "IBM Plex Sans",system-ui,sans-serif}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
-h1,h2{line-height:1.08;letter-spacing:-.02em;text-wrap:balance}h1{font-size:clamp(35px,4.4vw,56px)}h2{font-size:clamp(29px,3.5vw,44px)}h3{font-size:21px;line-height:1.3}
-a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #8ec5ff;outline-offset:3px}
-.in{max-width:1180px;margin:auto;padding-inline:20px}.sec{padding-block:clamp(56px,7.5vw,108px)}.sec{border-top:1px solid var(--trait)}
-.lead{margin-top:14px;color:var(--gris);max-width:40em}.techno{margin-top:18px;color:var(--gris);font-size:16px}.note{margin-top:12px;font-size:14.5px;color:var(--gris)}
-mark{background:var(--jaune);color:var(--nuit);padding:1px 4px}mark.c{background:var(--corail)}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
-@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.75rem,3.4vw,2.625rem)}h3{font-size:1.25rem;letter-spacing:0}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.in{max-width:1120px;margin:auto;padding-inline:40px}
+.petit-seul{display:none}
+.impr{display:none}
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Feutres : jaune = lu par la machine ou prouvé, corail = à vérifier par une personne. Rien d'autre. */
+mark{background:var(--jaune);color:var(--nuit);padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+mark.c{background:var(--corail)}
+
+/* Barre du haut : contact et CV restent à un geste */
+.barre{position:sticky;top:0;z-index:2;background:var(--fond);border-bottom:1px solid var(--ligne)}
+.barre nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;min-height:60px;font-weight:600}
+.barre a{display:inline-flex;flex:none;align-items:center;justify-content:center;min-height:44px;min-width:44px;white-space:nowrap}
+.barre .nom{flex:0 1 auto;min-width:min-content;white-space:normal;margin-right:auto;font-weight:700}
+.barre .b{padding:0 16px;border:1.5px solid var(--encre);border-radius:4px;text-decoration:none}
+.barre .b.p{background:var(--papier);border-color:var(--papier);color:var(--nuit)}
+
+/* Actions : pleines ou encadrées, jamais au feutre */
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.acts a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 16px;border:2px solid var(--nuit);border-radius:4px;font-weight:600;text-decoration:none}
+.acts a.p{background:var(--nuit);color:var(--papier)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:6px 18px;border:2px solid currentColor;border-radius:4px;background:none;font-weight:600;line-height:1.25;text-decoration:none}
+
+/* Premier écran : la fiche */
+.accueil{padding-block:24px 56px}
+.onglets{display:none}.js .onglets{display:flex;gap:4px}
+.onglets button{min-height:48px;padding:0 22px;border:1.5px solid #7d8493;border-bottom:0;border-radius:4px 4px 0 0;background:var(--pose);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.onglets button[aria-selected=true]{background:var(--papier);border-color:var(--papier);color:var(--nuit);text-decoration:none}
+.js:not(.pret) #demo{display:none}html:not(.js) .demo{margin-top:16px}
+.papier{background:var(--papier);color:var(--nuit);border-radius:4px}
+.js .accueil .papier{border-top-left-radius:0}
+.fiche{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:". reussite" "qui reussite" "suite reussite" ". reussite";grid-template-rows:1fr auto auto 1fr;column-gap:56px;padding:40px 48px}
+.qui{grid-area:qui}.reussite{grid-area:reussite;border-left:1px solid var(--trait);padding-left:48px}.suite{grid-area:suite;margin-top:28px}
+/* La police de secours est plus large : lignes réservées et boutons sur un rang, pour que rien ne bouge quand Plex arrive */
+@media screen and (min-width:861px){.cherche{min-height:calc(4.5em + 21px)}#hiitch .deux{margin-top:18px}}
+@media screen and (min-width:1200px){.suite .acts{flex-wrap:nowrap}.suite .acts a{text-align:center;line-height:1.25}}
+h1{font-size:clamp(2.125rem,4.8vw,3.75rem);line-height:1.05;letter-spacing:-.03em}
+.formation{margin-top:12px;font-size:1.1875rem;line-height:1.45}
+.cherche{margin-top:22px;padding-top:20px;border-top:1px solid var(--trait);font-size:1.3125rem;line-height:1.5}
+.reussite h2{font-size:1.125rem;letter-spacing:0;line-height:1.35;color:var(--moyen);font-weight:600}
+.temps{margin-top:14px}
+.temps div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:4px 12px;font-weight:600}
+.temps div+div{margin-top:14px}
+.temps dd{font-size:1.875rem;line-height:1.2;text-align:right}
+.temps i{grid-column:1/-1;height:18px;background:#8b8f98}
+.temps .m i{width:calc(100% / 60);min-width:6px;height:28px;background:var(--jaune);box-shadow:inset 0 0 0 1.5px var(--nuit)}
+.bilan{margin-top:24px;font-size:1.25rem;line-height:1.55}
+.limite{margin-top:10px;font-size:1rem;line-height:1.45;color:var(--moyen)}
+
+/* La démo : seule interaction forte */
+.demo{padding:32px 48px 36px}
+.js .demo,.js .fiche{min-height:534px}
+[hidden]{display:none!important}
+.demo h2{font-size:1.5rem}
+.demo>p{margin-top:6px;font-size:1rem;color:var(--moyen)}
+.choix{display:none}.js .choix{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.choix button{min-height:44px;padding:4px 16px;border:2px solid var(--nuit);border-radius:4px;background:none;font-size:1rem;font-weight:600}
+.choix button[aria-pressed=true]{background:var(--nuit);color:var(--papier)}
+.cas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;margin-top:22px}
+.cas h3{font-size:1.125rem}.cas .texte{margin-top:8px;font-size:1.125rem}
+.cas dt{font-size:1rem;color:var(--moyen)}.cas dd{margin-bottom:10px}.cas dd.lu{font-family:"IBM Plex Mono",monospace;font-weight:500}
+.verdict{background:var(--jaune);padding:12px 16px;font-weight:700;font-size:1.1875rem}.verdict.c{background:var(--corail)}
+.verdict span{display:block;font-size:1rem;font-weight:400}
+
+/* Projets */
+section.projet,section.bloc{padding-block:72px;border-top:1px solid var(--ligne)}
+.chapeau{margin-top:10px;color:var(--gris);max-width:40em}
+.trois{margin-top:26px}
+.trois div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:12px 0;border-top:1px solid var(--ligne)}
+.trois dt{font-weight:600;color:var(--gris)}
+.deux{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:start}
+details{margin-top:20px}
+summary{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px;border:1.5px solid #8b919e;border-radius:4px;font-weight:600;line-height:1.3;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font:500 1.25rem/1 "IBM Plex Mono",monospace}
+details[open]>summary::before{content:"−"}
+.fond{padding-top:18px;max-width:70em}.fond p+p{margin-top:10px}
+.liens{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;margin-top:20px}.liens details{margin-top:0}.liens details[open]{flex-basis:100%}
+
+/* Hiitch : un relevé de contrôle */
+.releve{padding:26px 28px}
+.releve h3{font-size:1.25rem}
+.releve li{padding:14px 0;border-bottom:1px solid var(--trait)}
+.releve li b{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:1.0625rem}
+.releve li span{display:block;margin-top:2px;font-size:1rem;color:var(--moyen)}
+.releve>p{margin-top:16px}
+.carte{max-width:520px;background:var(--pose);border-radius:3px;margin-top:14px}
+.consignes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-top:22px}.consignes p{color:var(--gris)}
+
+/* Xiatech : un aiguillage */
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:34px}
+.tri-t{display:table;margin:34px auto 0;padding:10px 20px;background:var(--papier);color:var(--nuit);border-radius:4px;font-weight:700}
+.tri{margin-top:0;position:relative;padding-top:22px}
+.tri::before{content:"";position:absolute;top:0;left:50%;height:11px;border-left:2px solid var(--gris)}
+.tri li{position:relative;padding:14px 16px 0;text-align:center}
+.tri li::before{content:"";position:absolute;top:-11px;left:0;right:0;border-top:2px solid var(--gris)}
+.tri li:first-child::before{left:50%}.tri li:last-child::before{right:50%}
+.tri li::after{content:"";position:absolute;top:-11px;left:50%;height:20px;border-left:2px solid var(--gris)}
+.tri b{display:block;font-size:1.25rem}.tri span{color:var(--gris);font-size:1rem;display:block;margin-top:4px}
+.score{font-size:clamp(2.125rem,5vw,3.25rem);font-weight:700;line-height:1.3;letter-spacing:-.03em}
+
+/* Vigie : une carte */
+.cote{margin-top:26px}
+.plan{position:relative;background:var(--pose)}.plan.vide svg{display:none}
+/* ::after n'existe que sur une image absente : il couvre les traits, sans JavaScript */
+.plan img::after{content:attr(alt);position:absolute;inset:0;z-index:1;padding:12px;background:var(--pose)}
+.plan img{width:100%}.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.cote .large{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 40px;align-items:end}
+.mesure b{display:block;font-size:clamp(2.375rem,5vw,3.875rem);line-height:1.2;letter-spacing:-.03em}
+.legende{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px;font-size:1rem}
+.legende span{display:flex;align-items:center;gap:8px}.legende svg{width:34px;height:12px;flex:none}
+.source{margin-top:8px;font-size:1rem;color:var(--gris)}
+
+/* Incognidoc : une lettre caviardée */
+.lettre{padding:28px 30px;line-height:2;font-size:1.125rem}
+.noir{display:inline-block;height:1.15em;vertical-align:-.18em;background:var(--nuit);border-radius:1px}
+.avant{line-height:2}
+
+/* Autres projets, parcours */
+.autres{margin-top:18px}
+.autres li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2px 40px;padding:14px 0;border-top:1px solid var(--ligne)}
+.autres h3{font-size:1.125rem}.autres small{display:block;font-size:1rem;color:var(--gris)}.autres p{color:var(--gris)}
+.par{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.par li{padding:12px 0;border-top:1px solid var(--ligne)}.par b{display:block}.par span{color:var(--gris)}
+.comp{margin-top:6px}.comp dt{font-weight:600;margin-top:10px}.comp dd{color:var(--gris)}
+
+.fin{background:var(--papier);color:var(--nuit);padding-block:56px}
+.fin p{margin-top:12px;max-width:36em}
+.fin .mail{display:inline-flex;align-items:center;min-height:52px;margin-top:14px;font-size:clamp(1.3125rem,3.4vw,2.125rem);font-weight:700;overflow-wrap:anywhere}
+.fin ul{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:8px;font-weight:600}.fin li a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+
+@media(max-width:860px){
+.fiche{grid-template-columns:minmax(0,1fr);grid-template-areas:"qui" "reussite" "suite";grid-template-rows:none}
+.suite{margin-top:18px}
+.reussite{border-left:0;border-top:1px solid var(--trait);padding:16px 0 0;margin-top:18px}
+.js .fiche,.js .demo{min-height:0}
+.cas,.deux,.cote .large{grid-template-columns:minmax(0,1fr)}
+.deux{gap:28px}.par{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+html{scroll-padding-top:4rem}
+body{font-size:1rem;line-height:1.5}
+.in{padding-inline:16px}
+.barre nav{gap:8px;min-height:56px;font-size:1rem}.barre .opt{display:none}.barre .b{padding:0 12px}
+.accueil{padding-block:8px 36px}
+.onglets button{flex:1;min-height:44px;padding:0 8px;font-size:1rem}
+.fiche{padding:14px 16px 16px}
+h1{font-size:2.125rem}
+.formation{margin-top:6px;font-size:1rem;line-height:1.4}
+.cherche{margin-top:10px;padding-top:10px;font-size:1.0625rem;line-height:1.45}
+.reussite{margin-top:10px;padding-top:10px}
+.reussite h2{font-size:1rem}
+.temps{margin-top:6px}.temps div+div{margin-top:4px}.temps dd{font-size:1.3125rem}.temps i{height:10px}.temps .m i{height:16px}
+.bilan{margin-top:10px;font-size:1.0625rem;line-height:1.45}
+.limite{margin-top:6px;line-height:1.4}
+.petit-seul{display:inline}.large-seul{display:none}
+.acts{gap:8px}.acts a{flex:1 1 0;min-width:min-content;padding:4px 8px;text-align:center;line-height:1.25}
+.demo{padding:18px 16px 20px}.demo h2{font-size:1.25rem}.choix button{padding:4px 10px}.js .choix{gap:6px;margin-top:14px}.cas{gap:14px;margin-top:16px}.cas .texte{font-size:1.0625rem}
+section.projet,section.bloc{padding-block:32px}
+h2{font-size:1.6875rem}
+.trois{margin-top:16px}.trois div{display:block;padding:8px 0}.trois dt,.trois dd{display:inline}.trois dt::after{content:"\00a0: "}.trois dd .score{margin:2px 0}
+.releve{padding:18px 16px}.releve li{padding:8px 0}.par li{padding:8px 0}.lettre{line-height:1.8}
+.consignes,.autres li{grid-template-columns:minmax(0,1fr)}
+.tri-t{margin:22px 0 0}.tri{grid-template-columns:minmax(0,1fr);padding:0 0 0 22px}.tri::before{display:none}.tri li{text-align:left;padding:10px 0 0}.tri li::before,.tri li:first-child::before,.tri li:last-child::before{left:-12px;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--gris)}.tri li:last-child::before{bottom:auto;height:22px}.tri li::after{left:-12px;top:22px;width:10px;height:0;border-left:0;border-top:2px solid var(--gris)}.tri b{font-size:1rem}.tri span{margin-top:0}
+.lettre{padding:18px 16px;font-size:1rem}
+.autres li{padding:8px 0}
+.fin{padding-block:40px}
+}
+/* Sans fonds (contraste forcé, impression), les barres et les caviardages sont tracés en bordure */
+@media (forced-colors:active){
+.temps i,.temps .m i{height:0;border-top:12px solid CanvasText;background:none;box-shadow:none}
+.temps .m i{border-top-width:20px}
+.noir{height:auto;border-top:1.15em solid CanvasText}
+.verdict{border:2px solid CanvasText}
+.onglets button[aria-selected=true],.choix button[aria-pressed=true]{forced-color-adjust:none;background:Highlight;border-color:Highlight;color:HighlightText}
+}
+@page{margin:10mm}
+@media print{
+:root{--fond:#fff;--pose:#fff;--encre:#1b1e24;--gris:#3a3f4a;--ligne:#aab;--papier:#fff}
+html{font-size:11.5px}
+body{color-scheme:light;font-size:1rem;line-height:1.35}
+.in{padding:0;max-width:none}
+.barre,.onglets,.acts,.choix,summary,#demo,.fin li:first-child,#vers-demo{display:none!important}
+.impr{display:block;font-weight:700}
+#fiche.fiche{display:grid!important}
+.accueil{padding:0 0 8px}
+.fiche{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"qui reussite" "suite reussite";grid-template-rows:auto 1fr;column-gap:24px;min-height:0!important;padding:14px 18px;border:1px solid var(--trait)}
+.reussite{border-left:1px solid var(--trait);border-top:0;margin:0;padding:0 0 0 24px}
+h1{font-size:2.6rem}h2{font-size:1.6rem}
+.formation,.cherche,.bilan,.lettre,.releve li b,.tri b{font-size:1rem}
+.cherche{margin:8px 0 0;padding-top:6px}.suite{margin-top:8px}
+.bilan,.temps{margin-top:8px}.temps dd{font-size:1.6rem}
+.temps i,.temps .m i{height:0;border-top:9px solid #8b8f98;background:none;box-shadow:none}
+.temps .m i{border-top:14px solid var(--jaune);outline:1px solid var(--nuit)}
+mark,.temps i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.verdict{border:2px solid var(--nuit)}
+section.projet,section.bloc{padding-block:8px;break-inside:avoid}
+h2,h3{break-after:avoid}
+li,figure,.releve,.lettre,.trois div,.tri{break-inside:avoid}
+.chapeau{margin-top:2px}
+.trois{margin-top:6px}.trois div{grid-template-columns:7em minmax(0,1fr);padding:3px 0}
+.deux{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px}
+.releve{padding:10px 12px;border:1px solid var(--trait)}.releve li{padding:3px 0}.releve>p{margin-top:6px}
+.tri-t{margin:6px auto 0;padding:2px 12px;border:1px solid var(--nuit)}.tri{padding-top:14px}.tri li{padding:6px 8px 0}
+.score{font-size:1.8rem}
+.cote{margin-top:6px}.cote .large{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);align-items:center}
+.mesure b{font-size:2rem}
+.lettre{padding:10px 12px;border:1px solid var(--trait);line-height:1.6}
+.noir{height:auto;border-top:1.15em solid var(--nuit);background:none}
+.liens{margin-top:4px}
+a.bt{display:block;min-height:0;padding:0;border:0;font-weight:400}a.bt::after,.fin a[href^=http]::after{content:" : " attr(href)}
+.autres{margin-top:4px}.autres li{grid-template-columns:minmax(0,1fr) minmax(0,2fr);padding:3px 0}.autres h3{font-size:1rem}
+.par{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:4px}.par li{padding:3px 0}
+.fin{padding-block:8px;break-inside:avoid}.fin p{margin-top:2px}.fin .mail{min-height:0;margin-top:2px;font-size:1.3rem}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style></head><body>
-
-<style>
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;padding-block:14px;font-weight:500}nav a{text-decoration:none;padding:11px 0}nav a:first-child{margin-right:auto;font-weight:700}
-.hero{padding-block:clamp(18px,3vw,44px) clamp(52px,7vw,92px)}.intro{margin-top:20px;font-size:19px;color:var(--gris);max-width:32em}.dispo{margin-top:18px;font-weight:600;font-size:18px}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.acts a{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;font-weight:600;text-decoration:none;border-radius:4px;background:var(--jaune);color:var(--nuit);border:1.5px solid var(--jaune);transition:transform .14s var(--sortie)}.acts a+a{background:none;color:var(--encre);border-color:var(--gris)}.acts a:active{transform:scale(.97)}
-.essai{background:var(--papier);color:var(--nuit);border-radius:3px}
-.onglets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--pose);color:var(--encre);border-radius:3px 3px 0 0;overflow:hidden}.onglets button{min-height:52px;border:0;background:none;padding:6px;font-size:15.5px;font-weight:600;line-height:1.2}.onglets button[aria-pressed=true]{background:var(--papier);color:var(--nuit)}.onglets button:focus-visible{outline-offset:-4px}
-.doc{padding:24px clamp(18px,2.6vw,32px) 28px}.doc>p{margin:8px 0 18px;min-height:82px}
-.lu{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;border-top:1px solid #cbc6b6;padding-top:16px;font-size:16px;line-height:1.45}.lu dt{color:var(--moyen)}.lu dd:first-of-type{font-family:"IBM Plex Mono",monospace;font-weight:500}.lu dd{min-height:2.9em}.lu dd:first-of-type{min-height:0}
-.verdict{margin-top:14px;padding:12px 16px;background:var(--jaune);font-weight:700;font-size:19px;animation:pose .22s var(--sortie)}.verdict.w{background:var(--corail)}.verdict small{display:block;font-size:15.5px;font-weight:400}
-@keyframes pose{from{opacity:0;transform:scale(.95)}}
-@media(max-width:560px){nav{gap:0 18px}nav a:first-child{width:100%}.acts a{flex:1 1 100%;justify-content:center}}
 </style>
-<header class="in"><nav aria-label="Navigation"><a href="#accueil">Ilhan Gokmen</a><a href="#hiitch">Hiitch</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></nav>
-<div class="hero duo" id="accueil"><div><h1>Je crée des outils d'IA, et je teste leurs réponses</h1>
-<p class="intro">Je m'appelle Ilhan Gokmen. Je suis en Master 1 Informatique, parcours Ingénierie des Données, à La Rochelle Université.</p>
-<p class="dispo">Je cherche un <mark>stage data dès le 12 avril 2027</mark>, de 8 à 12 semaines, avec une alternance possible dès juillet.</p>
-<div class="acts"><a href="mailto:igokmen0317@gmail.com?subject=Proposition%20d'entretien">Me proposer un entretien</a><a href="CV_Ilhan_Gokmen.pdf" download id="cv">Télécharger mon CV</a></div></div>
-<div><div class="essai"><div class="onglets" id="ong"></div><div class="doc" id="doc" aria-live="polite"></div></div><p class="note">Mon outil de stage, en version simplifiée. Choisissez un document : ils sont inventés et les résultats sont préparés.</p></div></div></header>
+</head>
+<body>
 
-<style>
-.phrase{font-size:clamp(23px,2.8vw,34px);line-height:1.6;font-weight:500}.phrase button{display:inline;text-align:left;border:0;background:var(--jaune);color:var(--nuit);padding:2px 8px;font-weight:600;line-height:1.3;border-radius:2px}.phrase button.c{background:var(--corail)}.phrase button[aria-pressed=true]{box-shadow:0 5px 0 var(--encre)}
-.preuves{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:38px}.preuve{background:var(--papier);color:var(--nuit);padding:26px 28px;min-height:225px;border-radius:3px}.preuve p{margin-top:12px}
-.err{margin-top:26px}.err li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 40px;padding:20px 0;border-top:1px solid var(--trait)}.err small{display:block;color:var(--gris);font-size:15px}.err b{font-size:19px;line-height:1.35;display:block}
-details{margin-top:clamp(40px,5vw,64px);border-block:1px solid var(--trait)}summary{cursor:pointer;padding:20px 0;font-weight:600;font-size:19px}details .duo{padding:12px 0 8px}
-#carte{display:block;width:100%;background:var(--pose);border-radius:3px;cursor:crosshair;touch-action:manipulation}#carte text{font:600 14px "IBM Plex Sans",sans-serif;fill:var(--encre)}#res{margin-top:18px;min-height:84px}#res b{display:block;font-size:20px}
-.pq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 56px;padding:28px 0 32px}.pq p{color:var(--gris);margin-top:4px}
-@media(max-width:860px){.preuves{grid-template-columns:minmax(0,1fr)}.preuve{min-height:0}}@media(max-width:640px){.err li,.pq{grid-template-columns:minmax(0,1fr)}}
-</style>
-<main><section class="sec" id="hiitch"><div class="in"><h2>Mon stage chez Hiitch : lire des attestations d'assurance</h2>
-<p class="lead">D'avril à juin 2026, à Niort. Hiitch édite un logiciel pour les bailleurs sociaux, qui doivent vérifier l'assurance de leurs locataires.</p>
-<div class="preuves"><p class="phrase" id="phrase">J'ai conçu l'outil seul. <button type="button">786 attestations sur 790</button> sont bien lues ou signalées. Il lui faut <button type="button">environ 3 secondes</button> par document. En cas de doute, <button type="button" class="c">une personne vérifie</button>.</p><div class="preuve" id="preuve" aria-live="polite"></div></div>
-<h3 style="margin-top:clamp(48px,6vw,80px);font-size:clamp(23px,2.6vw,30px)">Où l'IA se trompe, et comment je le détecte</h3><ul class="err" id="err"></ul>
-<details><summary>Comment l'outil choisit la bonne consigne</summary>
-<div class="duo"><div><svg id="carte" viewBox="0 0 520 400" role="img" aria-label="Carte de documents regroupés par ressemblance, avec un nouveau document relié à ses sept voisins."></svg><p class="note">Points inventés. Touchez la carte pour déplacer le document.</p></div>
-<div><h3>Reconnaître la famille avant de lire</h3><p style="margin-top:10px">Chaque assureur écrit ses dates à sa façon. L'outil place donc l'attestation près de celles qui lui ressemblent, et ses sept voisins indiquent la consigne à donner au modèle.</p><p id="res" aria-live="polite"></p></div></div>
-<div class="pq"><div><h3>Embeddings, en local</h3><p>768 nombres résument le texte. C'est plus solide que de chercher le nom de l'assureur, que l'OCR abîme parfois.</p></div><div><h3>ACP</h3><p>Elle retire une partie du bruit et permet de voir les groupes à l'écran.</p></div><div><h3>Clustering hiérarchique</h3><p>J'ignorais combien de familles existaient. Je l'ai comparé à k-means et à HDBSCAN.</p></div><div><h3>Trois consignes</h3><p>Pour une dizaine de groupes. L'un d'eux rassemble à 98 % les documents d'un même assureur.</p></div></div></details>
-<p class="techno">Python, FastAPI, OCR, OpenCV, LLM local avec Ollama, embeddings, clustering</p></div></section>
+<header class="barre"><nav class="in" aria-label="Navigation">
+<a class="nom" href="#accueil">Ilhan Gokmen</a>
+<a class="opt" href="#hiitch">Projets</a>
+<a class="opt" href="#parcours">Parcours</a>
+<a class="b" href="CV_Ilhan_Gokmen.pdf" download>CV<span class="cache"> : télécharger (PDF)</span></a>
+<a class="b p" href="mailto:igokmen0317@gmail.com?subject=Proposition%20d'entretien">Me contacter</a>
+</nav></header>
 
-<style>
-.cmp{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:var(--pose)}.cmp>div{position:absolute;inset:0}.cmp img,.cmp svg{position:absolute;inset:0;width:100%;height:100%;display:block}.cmp .ap{clip-path:inset(0 0 0 var(--x,30%))}
-.cmp i{position:absolute;top:0;bottom:0;left:var(--x,30%);width:3px;margin-left:-1.5px;background:var(--papier);pointer-events:none;box-shadow:0 0 0 1.5px var(--fond)}.cmp i:after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;border-radius:50%;box-shadow:0 0 0 2px var(--fond);background:var(--papier) linear-gradient(90deg,#0000 16px,#1b1e24 16px 18px,#0000 18px 22px,#1b1e24 22px 24px,#0000 24px 28px,#1b1e24 28px 30px,#0000 30px)}
-.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.cmp input:focus-visible+i{outline:3px solid #8ec5ff}.cmp span{position:absolute;bottom:12px;background:var(--papier);color:var(--nuit);font-weight:600;padding:3px 10px;pointer-events:none}
-.chiffre{display:block;font-size:clamp(40px,5.4vw,66px);font-weight:700;line-height:1.05;letter-spacing:-.03em}
-.txt p{margin-top:14px}.txt .chiffre+p{margin-top:4px;color:var(--gris)}
-</style>
-<section class="sec" id="projets"><div class="in"><h2>Vigie : mesurer le recul de la côte depuis l'espace</h2><p class="lead">Projet personnel, décembre 2026. Un agent IA étudie des images satellite de la Charente-Maritime et rédige de courtes enquêtes.</p>
-<div class="duo" style="margin-top:36px"><figure><div class="cmp" id="cmp"><div><img src="cote-avant.jpg" alt="La côte ouest de la Coubre le 1er septembre 2018"><svg viewBox="0 0 1000 750"><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#fff" stroke-width="6"/></svg><span style="left:12px">2018</span></div><div class="ap"><img src="cote-apres.jpg" alt="La même côte le 4 septembre 2026"><svg viewBox="0 0 1000 750"><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#fff" stroke-width="6"/><path d="M330 -60L342 -35L331 -10L336 15L352 40L358 62L340 85L348 106L358 128L380 148L365 171L362 196L377 220L360 247L409 267L412 292L382 320L375 346L384 370L380 395L378 421L380 446L384 470L390 495L395 520L392 545L397 570L395 595L401 620L401 645L409 669L416 693L406 719L409 744L421 768L431 792L432 816" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M330 -60L342 -35L331 -10L336 15L352 40L358 62L340 85L348 106L358 128L380 148L365 171L362 196L377 220L360 247L409 267L412 292L382 320L375 346L384 370L380 395L378 421L380 446L384 470L390 495L395 520L392 545L397 570L395 595L401 620L401 645L409 669L416 693L406 719L409 744L421 768L431 792L432 816" fill="none" stroke="#f4e06d" stroke-width="6"/></svg><span style="right:12px">2026</span></div><input type="range" min="0" max="100" value="30" aria-label="Comparer 2018 et 2026"><i></i></div>
-<figcaption class="note">Glissez pour comparer. Limite de la végétation en blanc pour 2018, en jaune pour 2026. Contient des données Copernicus Sentinel modifiées.</figcaption></figure>
-<div class="txt"><b class="chiffre">4,2 m par an</b><p>de recul mesuré sur la côte ouest, de 2018 à 2026</p><p>L'IA n'écrit jamais un chiffre elle-même. Le code mesure, l'agent écarte les mauvaises images et explique le résultat. Un chiffre sans preuve est bloqué.</p><p>J'ai comparé un agent, cinq agents et de simples règles sur 20 cas piégés : même score partout. J'ai donc gardé un seul agent.</p><p class="techno">Python, Sentinel-2, agent LLM, Pydantic, DuckDB, MapLibre</p></div></div></div></section>
+<main>
+<div class="in accueil" id="accueil">
+<div class="onglets" id="onglets"><button type="button" id="o-fiche" aria-controls="fiche">Ma fiche</button><button type="button" id="o-demo" aria-controls="demo">Essayer mon outil</button></div>
 
-<style>
-.vingt{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:26px 0 12px}.vingt i{aspect-ratio:1;background:var(--jaune);border-radius:2px}
-.dec li{padding:18px 0;border-top:1px solid var(--trait)}.dec li:last-child{border-bottom:1px solid var(--trait)}.dec b{font-size:21px;display:block}.dec li span{color:var(--gris)}
-</style>
-<section class="sec"><div class="in"><h2>Xiatech : un agent qui nettoie les données chaque jour</h2><p class="lead">Data Hygiene Watchdog, projet d'étude en équipe de 4 avec l'entreprise Xiatech, d'octobre à décembre 2026. J'étais chargé de l'agent, de ses instructions et de ses règles.</p>
-<div class="duo" style="margin-top:36px;align-items:start"><div><b class="chiffre">20 sur 20</b><div class="vingt" aria-hidden="true" id="vingt"></div><p>anomalies détectées sur 28 jours simulés, sans correction erronée. Les données justes sont passées de 91 % à 100 %.</p><p class="techno">Python, Google ADK, MCP, PostgreSQL, Scrum</p></div>
-<ul class="dec"><li><b>Il corrige</b><span>quand l'erreur est claire et la correction sûre.</span></li><li><b>Il met de côté</b><span>quand la donnée est bloquée. Rien n'est perdu.</span></li><li><b><mark class="c">Il demande à une personne</mark></b><span>quand le cas est ambigu. Il explique et attend.</span></li></ul></div></div></section>
+<div class="papier fiche" id="fiche">
+<div class="qui">
+<h1>Ilhan Gokmen</h1>
+<p class="formation">Master&nbsp;1 Informatique, Ingénierie des Données<span class="large-seul"><br></span><span class="petit-seul">, </span>La Rochelle Université</p>
+<p class="cherche">Je cherche <strong>un stage data dès le 12&nbsp;avril 2027</strong>, de 8 à 12 semaines. Alternance possible dès juillet.</p>
+</div>
+<div class="reussite">
+<h2>Chez Hiitch, par attestation<span class="large-seul"> d'assurance</span></h2>
+<dl class="temps">
+<div><dt>À la main</dt><dd>3&nbsp;min</dd><i aria-hidden="true"></i></div>
+<div class="m"><dt>Avec mon outil</dt><dd><mark>environ 3&nbsp;s</mark></dd><i aria-hidden="true"></i></div>
+</dl>
+<p class="bilan"><mark><strong>786 attestations sur 790</strong></mark> bien lues ou signalées. En cas de doute, dernière étape&nbsp;: <mark class="c">vérification manuelle</mark>.</p>
+<p class="limite">Test du 8 juin 2026. Les 4 autres ont échappé au contrôle.</p>
+</div>
+<div class="suite">
+<div class="acts"><a class="p" href="mailto:igokmen0317@gmail.com?subject=Proposition%20d'entretien">Me proposer un entretien</a><a href="CV_Ilhan_Gokmen.pdf" download>Télécharger mon CV</a></div>
+<p class="impr">igokmen0317@gmail.com<br>igokmen0317.github.io/portfolio</p>
+</div>
+</div>
 
-<style>
-.lettre{background:var(--papier);color:var(--nuit);padding:clamp(22px,3vw,36px);border-radius:3px;line-height:1.9}.lettre s{text-decoration:none;background:var(--jaune);padding:2px 4px;border-radius:2px;transition:background-color .16s var(--sortie),color .16s var(--sortie)}.lettre.on s{background:#1b1e24;color:#1b1e24;user-select:none}
-.bt{min-height:50px;margin-top:16px;padding:0 22px;border:1.5px solid var(--gris);background:none;border-radius:4px;font-weight:600}
-</style>
-<section class="sec"><div class="in duo"><div class="txt"><h2>Incognidoc : cacher les données personnelles</h2><p>Avant de partager un document avec une IA, mieux vaut retirer les noms, les adresses et les numéros. Incognidoc les repère sur l'ordinateur, sans rien envoyer en ligne.</p><p>On relit, on corrige, puis le texte masqué est vraiment effacé du PDF.</p><p class="techno">Python, OpenAI Privacy Filter, PyMuPDF, pytest</p><p><a href="https://github.com/igokmen0317/incognidoc">Voir le code d'Incognidoc</a></p></div>
-<div><div class="lettre" id="let"><p>Madame <s>Claire Morin</s>, née le <s>14 mai 1988</s>, habite au <s>12 rue des Tamaris</s>. Elle demande un rendez-vous et peut être jointe au <s>numéro fictif</s> ou à <s>claire@example.com</s>.</p></div><button type="button" class="bt" id="mas" aria-pressed="false">Masquer les données</button><p class="note">Personne inventée. Le modèle peut manquer une donnée, d'où la relecture.</p></div></div></section>
+<div class="papier demo" id="demo">
+<h2>Mon outil lit une attestation</h2>
+<p>Version simplifiée. Les documents sont inventés et les résultats préparés.</p>
+<div class="choix" role="group" aria-label="Choisir un document" id="choix"><button type="button" aria-pressed="false">Clair</button><button type="button" aria-pressed="false">Sans année</button><button type="button" aria-pressed="true">Douteux</button></div>
+<div aria-live="polite" id="resultats">
+<div class="cas" hidden>
+<div><h3>Attestation d'assurance habitation</h3><p class="texte">Garantie valable du 1er&nbsp;mars 2026 au <mark>28&nbsp;février 2027</mark>. Fait le 10&nbsp;février 2026.</p></div>
+<div><dl><dt>Date de fin lue</dt><dd class="lu">28/02/2027</dd><dt>Contrôle</dt><dd>La fin est bien après le début et la signature.</dd></dl><p class="verdict">Accepté<span>L'outil traite ce cas seul.</span></p></div>
+</div>
+<div class="cas" hidden>
+<div><h3>Attestation d'assurance habitation</h3><p class="texte">Contrat renouvelable au <mark>1er&nbsp;avril</mark>. Fait le <mark>29&nbsp;janvier 2026</mark>.</p></div>
+<div><dl><dt>Date de fin lue</dt><dd class="lu">01/04, sans année</dd><dt>Contrôle</dt><dd>Le code cherche le premier 1er&nbsp;avril après la signature.</dd></dl><p class="verdict">Accepté&nbsp;: 01/04/2026<span>L'IA n'invente pas l'année, le code la calcule.</span></p></div>
+</div>
+<div class="cas">
+<div><h3>Attestation d'assurance habitation</h3><p class="texte">Contrat ayant pris effet le 15&nbsp;janvier 2026. Ce contrat est <mark class="c">en cours à la date d'édition</mark>. Fait le 3&nbsp;février 2026.</p></div>
+<div><dl><dt>Date de fin lue</dt><dd class="lu">vide</dd><dt>Contrôle</dt><dd>Aucune date de fin&nbsp;: l'outil n'a pas le droit de deviner.</dd></dl><p class="verdict c">À vérifier par une personne<span>L'outil s'arrête et passe la main.</span></p></div>
+</div>
+</div>
+</div>
+</div>
 
-<style>
-.autres{margin-top:30px}.autres li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:6px 56px;padding:24px 0;border-top:1px solid var(--trait)}.autres small{display:block;color:var(--gris);font-size:15px;margin-top:4px}.autres .techno{margin-top:8px}
-.par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 72px;margin-top:34px}.par li,.par dl div{padding:14px 0;border-top:1px solid var(--trait)}.par h3{margin-bottom:14px}.par dt,.par b{font-weight:600;display:block}.par dd,.par span{color:var(--gris)}
-@media(max-width:700px){.autres li,.par{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec"><div class="in"><h2>Trois autres projets</h2><ul class="autres">
-<li><div><h3>Veille réglementaire</h3><small>Logement social, juin 2026</small></div><div><p>Chaque nouveau texte du Journal officiel sur le logement social est collecté, analysé par un modèle local, rangé en base et signalé par email et Slack.</p><p class="techno">n8n, Python, LLM local, PostgreSQL</p></div></li>
-<li><div><h3>Cybersecurity-360</h3><small>Équipe de 4</small></div><div><p>Une application pour explorer les cyberattaques dans le monde, avec une carte, un tableau de bord Power BI et un modèle de pertes financières.</p><p class="techno">Python, Flask, scikit-learn, Power BI</p><a href="https://github.com/mhamlaoui/CyberSecurity360" style="display:inline-block;padding:10px 0">Voir le code de Cybersecurity-360</a></div></li>
-<li><div><h3>Diabète Intelligent</h3><small>Équipe de 3</small></div><div><p>Un site de prédiction du diabète, avec préparation des données, comparaison de modèles et chatbot.</p><p class="techno">pandas, scikit-learn, NLP</p></div></li></ul></div></section>
-<section class="sec" id="parcours"><div class="in"><h2>Parcours et compétences</h2><div class="par"><div><h3>Formation et langues</h3><ul><li><b>Master Informatique, Ingénierie des Données</b><span>La Rochelle Université, 2026 à 2028</span></li><li><b>Licence Informatique</b><span>La Rochelle Université, 2023 à 2026</span></li><li><b>Langues</b><span>Français, turc courant, anglais B2</span></li></ul></div>
-<div><h3>Compétences</h3><dl><div><dt>Données</dt><dd>SQL, PostgreSQL, MongoDB, ETL, qualité des données</dd></div><div><dt>Tableaux de bord</dt><dd>Power BI, DAX, Power Query, Excel, Plotly</dd></div><div><dt>IA</dt><dd>LLM, RAG, agents, OCR, scikit-learn, PyTorch</dd></div><div><dt>Outils</dt><dd>Python, FastAPI, Git, Docker, Linux</dd></div></dl></div></div></div></section></main>
+<section class="projet" id="hiitch"><div class="in">
+<h2>Hiitch&nbsp;: lire des attestations d'assurance</h2>
+<p class="chapeau">Stage à Niort, chez un éditeur de logiciels pour les bailleurs sociaux, d'avril à juin 2026.</p>
+<div class="deux">
+<div>
+<dl class="trois">
+<div><dt>Le problème</dt><dd>Les bailleurs sociaux doivent vérifier l'assurance de leurs locataires. À la main, comptez 3&nbsp;minutes par document.</dd></div>
+<div><dt>Mon rôle</dt><dd>J'ai conçu l'outil&nbsp;: la lecture, les contrôles, la mise à disposition. Le plus délicat était de savoir quand il se trompe.</dd></div>
+<div><dt>Résultat</dt><dd><mark>786 sur 790</mark> bien lues ou signalées (<mark>99,5&nbsp;%</mark>), en <mark>environ 3&nbsp;secondes</mark> chacune. Les 4 autres ont échappé au contrôle.</dd></div>
+</dl>
+<div class="liens">
+<a class="bt" href="#demo" id="vers-demo">Essayer mon outil sur une attestation</a>
+<details><summary>Technique</summary>
+<div class="fond">
+<p>Python, FastAPI, OCR, OpenCV, LLM local avec Ollama, embeddings, clustering.</p>
+<p>La qualité des images est contrôlée avec OpenCV. L'outil est livré sous forme d'API. Tout tourne sur place&nbsp;: aucun document n'est envoyé à l'extérieur, car ils contiennent des données personnelles.</p>
+<h3 style="margin-top:24px">Reconnaître la famille avant de lire</h3>
+<p>Chaque assureur écrit ses dates à sa façon. L'outil place l'attestation près de celles qui lui ressemblent, et ses sept voisins indiquent la consigne à donner au modèle.</p>
+<svg class="carte" viewBox="0 0 520 400" role="img" aria-label="Carte de documents regroupés par ressemblance, avec un nouveau document relié à ses sept voisins."><line x1="398" y1="140" x2="414" y2="121" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="429" y2="126" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="426" y2="119" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="419" y2="110" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="437" y2="134" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="432" y2="115" stroke="#f3f0e6" stroke-width="1.5"/><line x1="398" y1="140" x2="420" y2="103" stroke="#f3f0e6" stroke-width="1.5"/><circle cx="139" cy="95" r="5" fill="#8c93a1"/><circle cx="107" cy="108" r="5" fill="#8c93a1"/><circle cx="107" cy="73" r="5" fill="#8c93a1"/><circle cx="98" cy="118" r="5" fill="#8c93a1"/><circle cx="111" cy="73" r="5" fill="#8c93a1"/><circle cx="100" cy="73" r="5" fill="#8c93a1"/><circle cx="116" cy="82" r="5" fill="#8c93a1"/><circle cx="92" cy="113" r="5" fill="#8c93a1"/><circle cx="108" cy="88" r="5" fill="#8c93a1"/><circle cx="102" cy="76" r="5" fill="#8c93a1"/><circle cx="134" cy="82" r="5" fill="#8c93a1"/><circle cx="125" cy="110" r="5" fill="#8c93a1"/><circle cx="132" cy="83" r="5" fill="#8c93a1"/><circle cx="96" cy="77" r="5" fill="#8c93a1"/><circle cx="134" cy="80" r="5" fill="#8c93a1"/><circle cx="193" cy="82" r="5" fill="#8c93a1"/><circle cx="214" cy="55" r="5" fill="#8c93a1"/><circle cx="214" cy="83" r="5" fill="#8c93a1"/><circle cx="190" cy="77" r="5" fill="#8c93a1"/><circle cx="226" cy="61" r="5" fill="#8c93a1"/><circle cx="201" cy="42" r="5" fill="#8c93a1"/><circle cx="220" cy="76" r="5" fill="#8c93a1"/><circle cx="185" cy="62" r="5" fill="#8c93a1"/><circle cx="193" cy="76" r="5" fill="#8c93a1"/><circle cx="211" cy="66" r="5" fill="#8c93a1"/><circle cx="193" cy="83" r="5" fill="#8c93a1"/><circle cx="190" cy="45" r="5" fill="#8c93a1"/><circle cx="193" cy="69" r="5" fill="#8c93a1"/><circle cx="192" cy="79" r="5" fill="#8c93a1"/><circle cx="192" cy="85" r="5" fill="#8c93a1"/><circle cx="84" cy="234" r="5" fill="#8c93a1"/><circle cx="84" cy="205" r="5" fill="#8c93a1"/><circle cx="112" cy="204" r="5" fill="#8c93a1"/><circle cx="111" cy="197" r="5" fill="#8c93a1"/><circle cx="81" cy="199" r="5" fill="#8c93a1"/><circle cx="70" cy="214" r="5" fill="#8c93a1"/><circle cx="113" cy="208" r="5" fill="#8c93a1"/><circle cx="91" cy="200" r="5" fill="#8c93a1"/><circle cx="80" cy="206" r="5" fill="#8c93a1"/><circle cx="86" cy="231" r="5" fill="#8c93a1"/><circle cx="103" cy="188" r="5" fill="#8c93a1"/><circle cx="116" cy="232" r="5" fill="#8c93a1"/><circle cx="112" cy="224" r="5" fill="#8c93a1"/><circle cx="100" cy="222" r="5" fill="#8c93a1"/><circle cx="109" cy="215" r="5" fill="#8c93a1"/><circle cx="182" cy="167" r="5" fill="#8c93a1"/><circle cx="168" cy="181" r="5" fill="#8c93a1"/><circle cx="209" cy="197" r="5" fill="#8c93a1"/><circle cx="211" cy="156" r="5" fill="#8c93a1"/><circle cx="211" cy="156" r="5" fill="#8c93a1"/><circle cx="191" cy="159" r="5" fill="#8c93a1"/><circle cx="205" cy="176" r="5" fill="#8c93a1"/><circle cx="191" cy="176" r="5" fill="#8c93a1"/><circle cx="179" cy="165" r="5" fill="#8c93a1"/><circle cx="189" cy="154" r="5" fill="#8c93a1"/><circle cx="184" cy="161" r="5" fill="#8c93a1"/><circle cx="201" cy="165" r="5" fill="#8c93a1"/><circle cx="170" cy="195" r="5" fill="#8c93a1"/><circle cx="205" cy="189" r="5" fill="#8c93a1"/><circle cx="219" cy="176" r="5" fill="#8c93a1"/><circle cx="271" cy="98" r="5" fill="#8c93a1"/><circle cx="318" cy="124" r="5" fill="#8c93a1"/><circle cx="301" cy="147" r="5" fill="#8c93a1"/><circle cx="267" cy="110" r="5" fill="#8c93a1"/><circle cx="289" cy="134" r="5" fill="#8c93a1"/><circle cx="296" cy="142" r="5" fill="#8c93a1"/><circle cx="315" cy="128" r="5" fill="#8c93a1"/><circle cx="282" cy="96" r="5" fill="#8c93a1"/><circle cx="285" cy="120" r="5" fill="#8c93a1"/><circle cx="312" cy="138" r="5" fill="#8c93a1"/><circle cx="307" cy="138" r="5" fill="#8c93a1"/><circle cx="295" cy="116" r="5" fill="#8c93a1"/><circle cx="311" cy="101" r="5" fill="#8c93a1"/><circle cx="319" cy="119" r="5" fill="#8c93a1"/><circle cx="292" cy="101" r="5" fill="#8c93a1"/><circle cx="150" cy="351" r="5" fill="#f3f0e6"/><circle cx="164" cy="312" r="5" fill="#f3f0e6"/><circle cx="152" cy="344" r="5" fill="#f3f0e6"/><circle cx="167" cy="310" r="5" fill="#f3f0e6"/><circle cx="136" cy="344" r="5" fill="#f3f0e6"/><circle cx="148" cy="308" r="5" fill="#f3f0e6"/><circle cx="147" cy="306" r="5" fill="#f3f0e6"/><circle cx="155" cy="341" r="5" fill="#f3f0e6"/><circle cx="180" cy="322" r="5" fill="#f3f0e6"/><circle cx="131" cy="304" r="5" fill="#f3f0e6"/><circle cx="162" cy="318" r="5" fill="#f3f0e6"/><circle cx="143" cy="316" r="5" fill="#f3f0e6"/><circle cx="128" cy="325" r="5" fill="#f3f0e6"/><circle cx="154" cy="296" r="5" fill="#f3f0e6"/><circle cx="137" cy="326" r="5" fill="#f3f0e6"/><circle cx="243" cy="304" r="5" fill="#f3f0e6"/><circle cx="244" cy="282" r="5" fill="#f3f0e6"/><circle cx="235" cy="292" r="5" fill="#f3f0e6"/><circle cx="256" cy="282" r="5" fill="#f3f0e6"/><circle cx="255" cy="295" r="5" fill="#f3f0e6"/><circle cx="248" cy="321" r="5" fill="#f3f0e6"/><circle cx="262" cy="324" r="5" fill="#f3f0e6"/><circle cx="251" cy="314" r="5" fill="#f3f0e6"/><circle cx="244" cy="283" r="5" fill="#f3f0e6"/><circle cx="278" cy="312" r="5" fill="#f3f0e6"/><circle cx="268" cy="274" r="5" fill="#f3f0e6"/><circle cx="276" cy="287" r="5" fill="#f3f0e6"/><circle cx="260" cy="299" r="5" fill="#f3f0e6"/><circle cx="257" cy="277" r="5" fill="#f3f0e6"/><circle cx="250" cy="272" r="5" fill="#f3f0e6"/><circle cx="356" cy="238" r="5" fill="#8c93a1"/><circle cx="354" cy="240" r="5" fill="#8c93a1"/><circle cx="348" cy="236" r="5" fill="#8c93a1"/><circle cx="322" cy="217" r="5" fill="#8c93a1"/><circle cx="349" cy="245" r="5" fill="#8c93a1"/><circle cx="352" cy="259" r="5" fill="#8c93a1"/><circle cx="346" cy="255" r="5" fill="#8c93a1"/><circle cx="364" cy="234" r="5" fill="#8c93a1"/><circle cx="333" cy="212" r="5" fill="#8c93a1"/><circle cx="330" cy="247" r="5" fill="#8c93a1"/><circle cx="358" cy="240" r="5" fill="#8c93a1"/><circle cx="355" cy="207" r="5" fill="#8c93a1"/><circle cx="362" cy="259" r="5" fill="#8c93a1"/><circle cx="335" cy="234" r="5" fill="#8c93a1"/><circle cx="351" cy="258" r="5" fill="#8c93a1"/><circle cx="444" cy="117" r="5" fill="#8ec5ff"/><circle cx="437" cy="134" r="5" fill="#8ec5ff"/><circle cx="420" cy="103" r="5" fill="#8ec5ff"/><circle cx="448" cy="110" r="5" fill="#8ec5ff"/><circle cx="426" cy="119" r="5" fill="#8ec5ff"/><circle cx="442" cy="110" r="5" fill="#8ec5ff"/><circle cx="432" cy="115" r="5" fill="#8ec5ff"/><circle cx="443" cy="139" r="5" fill="#8ec5ff"/><circle cx="444" cy="84" r="5" fill="#8ec5ff"/><circle cx="414" cy="121" r="5" fill="#8ec5ff"/><circle cx="466" cy="104" r="5" fill="#8ec5ff"/><circle cx="428" cy="91" r="5" fill="#8ec5ff"/><circle cx="429" cy="126" r="5" fill="#8ec5ff"/><circle cx="419" cy="110" r="5" fill="#8ec5ff"/><circle cx="417" cy="100" r="5" fill="#8ec5ff"/><circle cx="440" cy="279" r="5" fill="#f3f0e6"/><circle cx="448" cy="272" r="5" fill="#f3f0e6"/><circle cx="469" cy="275" r="5" fill="#f3f0e6"/><circle cx="433" cy="308" r="5" fill="#f3f0e6"/><circle cx="481" cy="292" r="5" fill="#f3f0e6"/><circle cx="447" cy="307" r="5" fill="#f3f0e6"/><circle cx="436" cy="324" r="5" fill="#f3f0e6"/><circle cx="445" cy="275" r="5" fill="#f3f0e6"/><circle cx="478" cy="293" r="5" fill="#f3f0e6"/><circle cx="456" cy="314" r="5" fill="#f3f0e6"/><circle cx="455" cy="291" r="5" fill="#f3f0e6"/><circle cx="475" cy="286" r="5" fill="#f3f0e6"/><circle cx="435" cy="281" r="5" fill="#f3f0e6"/><circle cx="433" cy="296" r="5" fill="#f3f0e6"/><circle cx="468" cy="284" r="5" fill="#f3f0e6"/><rect x="388" y="127" width="20" height="26" rx="2" fill="#f6f3ea" stroke="#16181c" stroke-width="3"/></svg>
+<p>Points inventés. Le carré clair est un nouveau document&nbsp;: consigne «&nbsp;année manquante&nbsp;», 7 voisins sur 7.</p>
+<div class="consignes">
+<div><h3>Embeddings, en local</h3><p>768 nombres résument le texte. C'est plus solide que de chercher le nom de l'assureur, que l'OCR abîme parfois.</p></div>
+<div><h3>ACP</h3><p>Elle retire une partie du bruit et permet de voir les groupes à l'écran.</p></div>
+<div><h3>Clustering hiérarchique</h3><p>J'ignorais combien de familles existaient. Je l'ai comparé à k-means et à HDBSCAN.</p></div>
+<div><h3>Trois consignes</h3><p>Pour une dizaine de groupes. L'un d'eux rassemble à 98&nbsp;% les documents d'un même assureur.</p></div>
+</div>
+</div></details>
+</div>
+</div>
+<div class="papier releve">
+<h3>Où l'IA se trompe, et comment je le détecte</h3>
+<ul>
+<li><b>«&nbsp;1er&nbsp;» devient «&nbsp;ter&nbsp;»</b><span>Des règles contrôlent la date lue.</span></li>
+<li><b>La date de fin manque</b><span>L'IA doit répondre «&nbsp;vide&nbsp;», jamais deviner.</span></li>
+<li><b>La fin tombe avant le début</b><span>Le code compare les dates entre elles.</span></li>
+</ul>
+<p><mark class="c">Dans les trois cas, une personne vérifie.</mark></p>
+</div>
+</div>
+</div></section>
 
-<style>.fin{background:var(--papier);color:var(--nuit);padding-block:clamp(48px,6.5vw,88px)}.fin p{margin-top:12px;max-width:36em}.fin .mail{display:inline-block;margin-top:22px;font-size:clamp(21px,3.7vw,38px);font-weight:700;padding:4px 0}.fin .li{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:14px;font-weight:600}.fin .li a{padding:11px 0}</style>
-<footer class="fin" id="contact"><div class="in"><h2>Un stage à me proposer ?</h2><p>Je suis disponible dès le 12 avril 2027, avec une alternance possible en Master 2 dès juillet.</p><a class="mail" href="mailto:igokmen0317@gmail.com?subject=Proposition%20d'entretien">igokmen0317@gmail.com</a><div class="li"><a href="CV_Ilhan_Gokmen.pdf" download class="cv2">Télécharger mon CV</a><a href="https://github.com/igokmen0317">GitHub</a></div></div></footer>
+<section class="projet" id="xiatech"><div class="in">
+<h2>Xiatech&nbsp;: des données vérifiées chaque jour</h2>
+<p class="chapeau">Projet d'étude avec l'entreprise Xiatech, en équipe de 4, d'octobre à décembre 2026.</p>
+<dl class="trois">
+<div><dt>Le problème</dt><dd>Xiatech voulait faire vérifier et corriger automatiquement les données d'un client, tout en gardant une personne dans la boucle.</dd></div>
+<div><dt>Mon rôle</dt><dd>J'étais chargé de l'agent IA, de ses instructions et de ses règles.</dd></div>
+<div><dt>Résultat</dt><dd><p class="score"><mark>20 sur 20</mark></p>anomalies détectées sur 28 jours simulés, sans correction erronée. Données justes&nbsp;: <mark>de 91&nbsp;% à 100&nbsp;%</mark>.</dd></div>
+</dl>
+<p class="tri-t">Les données du jour</p>
+<ul class="tri">
+<li><b>Il corrige</b><span>Erreur claire, correction sûre.</span></li>
+<li><b>Il met de côté</b><span>Donnée bloquée, rien n'est perdu.</span></li>
+<li><b><mark class="c">Il demande à une personne</mark></b><span>Cas ambigu&nbsp;: il explique et attend.</span></li>
+</ul>
+<details><summary>Technique</summary><div class="fond"><p>Data Hygiene Watchdog. L'agent contrôle les données avant leur entrée en base PostgreSQL. Xiatech nous a fourni les données simulées d'un client, un distributeur.</p><p>Python, Google ADK, MCP, PostgreSQL, Scrum.</p></div></details>
+</div></section>
 
-<script>{
-const $=i=>document.getElementById(i),tous=s=>[...document.querySelectorAll(s)];
-const D=[['Document clair','Garantie valable du 1er mars 2026 au <mark>28 février 2027</mark>. Fait le 10 février 2026.','28/02/2027','La fin est bien après le début et la signature.','Accepté',"L'outil traite ce cas seul."],
-['Année absente','Contrat renouvelable au <mark>1er avril</mark>. Fait le <mark>29 janvier 2026</mark>.','01/04, sans année','Le code cherche le premier 1er avril après la signature.','Accepté : 01/04/2026',"L'IA n'invente pas l'année, le code la calcule."],
-['Document douteux','Contrat ayant pris effet le 15 janvier 2026. Ce contrat est <mark class="c">en cours à la date d\'édition</mark>. Fait le 3 février 2026.','vide',"Aucune date de fin : l'outil n'a pas le droit de deviner.",'À vérifier par une personne',"L'outil s'arrête et passe la main."]];
-$('ong').innerHTML=D.map(d=>`<button type="button">${d[0]}</button>`).join('');const O=tous('#ong button');
-const voir=i=>{const d=D[i];O.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('doc').innerHTML=`<h3>Attestation d'assurance habitation</h3><p>${d[1]}</p><dl class="lu"><dt>Date de fin lue</dt><dd>${d[2]}</dd><dt>Contrôle</dt><dd>${d[3]}</dd></dl><div class="verdict ${i===2?'w':''}">${d[4]}<small>${d[5]}</small></div>`};O.forEach((b,i)=>b.onclick=()=>voir(i));voir(2);
-const P=[['Le test du 8 juin 2026',"790 attestations passées dans l'outil : 786 bien lues ou signalées pour relecture, soit 99,5 %.",'Les 4 autres ont échappé au contrôle.'],['3 secondes, contre 3 minutes à la main',"Le temps gagné vient de l'automatisation des cas simples.","Tout tourne sur place : aucun document n'est envoyé à l'extérieur, car ils contiennent des données personnelles."],['Le contrôle humain',"Des règles vérifient chaque réponse de l'IA. Si la date manque ou n'est pas cohérente, le document part en relecture.","Le plus délicat était de savoir quand l'outil se trompe."]];
-const F=tous('#phrase button'),pr=i=>{F.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('preuve').innerHTML=`<h3>${P[i][0]}</h3><p>${P[i][1]}</p><p>${P[i][2]}</p>`};F.forEach((b,i)=>b.onclick=()=>pr(i));pr(0);
-$('err').innerHTML=[['« 1er » devient « ter »','Des règles contrôlent la date lue.'],['La date de fin manque','L\'IA doit répondre « vide », jamais deviner.'],['La fin tombe avant le début','Le code compare les dates entre elles.']].map(x=>`<li><div><small>L'erreur</small><b>${x[0]}</b></div><div><small>Ce qui la détecte</small>${x[1]}</div><div><small>La suite</small><mark class="c">Une personne vérifie</mark></div></li>`).join('');
-$('vingt').innerHTML='<i></i>'.repeat(20);
-const c=$('cmp'),r=c.querySelector('input'),mv=()=>c.style.setProperty('--x',r.value+'%');r.oninput=mv;mv();
-$('mas').onclick=()=>{const on=$('let').classList.toggle('on');$('mas').setAttribute('aria-pressed',on);$('mas').textContent=on?'Réafficher les données':'Masquer les données';tous('#let s').forEach(s=>on?s.setAttribute('aria-hidden','true'):s.removeAttribute('aria-hidden'))};
-const G=[[110,95,0],[205,70,0],[95,215,0],[190,175,0],[290,120,0],[150,325,1],[255,300,1],[345,235,0],[440,110,2],[452,300,1]],T=[['Consigne générale',"Lire la date de fin telle qu'elle est écrite.",'#8c93a1'],['Consigne « année civile »',"Prendre le 31 décembre de l'année assurée.",'#f3f0e6'],['Consigne « année manquante »','Chercher la prochaine échéance après la signature.','#f4e06d']];
-let g=7;const rnd=()=>(g=g*16807%2147483647)/2147483647,N=[];G.forEach(([x,y,t])=>{for(let i=0;i<15;i++){const a=rnd()*6.283,d=30*Math.sqrt(rnd());N.push([x+Math.cos(a)*d,y+Math.sin(a)*d,t])}});
-const m=$('carte'),put=(x,y)=>{const n=N.map(p=>[...p,Math.hypot(p[0]-x,p[1]-y)]).sort((a,b)=>a[3]-b[3]).slice(0,7),v=[0,0,0];n.forEach(p=>v[p[2]]++);const t=v.indexOf(Math.max(...v)),l=x>330;
-m.innerHTML=n.map(p=>`<line x1="${x}" y1="${y}" x2="${p[0]}" y2="${p[1]}" stroke="#f3f0e6" stroke-width="1.5"/>`).join('')+N.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${T[p[2]][2]}"/>`).join('')+`<rect x="${x-9}" y="${y-12}" width="18" height="24" rx="2" fill="#ff8f70" stroke="#16181c" stroke-width="2"/><text x="${l?x-16:x+16}" y="${y+5}" text-anchor="${l?'end':'start'}" stroke="#20232a" stroke-width="5" paint-order="stroke">Nouveau document</text>`;$('res').innerHTML=`<b>${T[t][0]}</b>${T[t][1]} ${v[t]} voisins sur 7.`};
-m.onclick=e=>{const b=m.getBoundingClientRect();put((e.clientX-b.left)*520/b.width,(e.clientY-b.top)*400/b.height)};put(398,140);
-}</script></body></html>
+<section class="projet" id="vigie"><div class="in">
+<h2>Vigie&nbsp;: le recul de la côte vu de l'espace</h2>
+<p class="chapeau">Projet personnel, décembre 2026, en Charente-Maritime.</p>
+<figure class="cote"><div class="large">
+<div class="plan"><img src="cote-apres.jpg" width="1000" height="750" onerror="this.parentNode.classList.add('vide')" alt="Image satellite de la côte ouest de la Coubre le 4 septembre 2026, avec la limite de la végétation en 2018 et en 2026 : celle de 2026 a reculé vers les terres."><svg viewBox="0 0 1000 750" aria-hidden="true"><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#fff" stroke-width="6"/><path d="M330 -60L342 -35L331 -10L336 15L352 40L358 62L340 85L348 106L358 128L380 148L365 171L362 196L377 220L360 247L409 267L412 292L382 320L375 346L384 370L380 395L378 421L380 446L384 470L390 495L395 520L392 545L397 570L395 595L401 620L401 645L409 669L416 693L406 719L409 744L421 768L431 792L432 816" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M330 -60L342 -35L331 -10L336 15L352 40L358 62L340 85L348 106L358 128L380 148L365 171L362 196L377 220L360 247L409 267L412 292L382 320L375 346L384 370L380 395L378 421L380 446L384 470L390 495L395 520L392 545L397 570L395 595L401 620L401 645L409 669L416 693L406 719L409 744L421 768L431 792L432 816" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="22 12"/></svg></div>
+<figcaption>
+<p class="mesure"><b><mark>4,2&nbsp;m par an</mark></b>de recul mesuré sur la côte ouest, de 2018 à 2026.</p>
+<p class="legende"><span><svg viewBox="0 0 34 12" aria-hidden="true"><path d="M0 6H34" stroke="#1b1e24" stroke-width="11"/><path d="M0 6H34" stroke="#fff" stroke-width="5"/></svg>Végétation en 2018</span><span><svg viewBox="0 0 34 12" aria-hidden="true"><path d="M0 6H34" stroke="#1b1e24" stroke-width="11"/><path d="M0 6H34" stroke="#fff" stroke-width="5" stroke-dasharray="9 4"/></svg>En 2026</span></p>
+<p class="source">Contient des données Copernicus Sentinel modifiées.</p>
+</figcaption></div></figure>
+<dl class="trois">
+<div><dt>Le problème</dt><dd>Suivre le littoral par images satellite, sans que l'IA invente un chiffre.</dd></div>
+<div><dt>Mon rôle</dt><dd>J'ai construit l'ensemble&nbsp;: un agent IA trie les images et explique, le code mesure.</dd></div>
+<div><dt>Résultat</dt><dd>Un recul mesuré, et tout chiffre sans preuve est bloqué.</dd></div>
+</dl>
+<div class="liens">
+<details><summary>Technique</summary><div class="fond"><p>J'ai comparé de simples règles, un agent et cinq agents sur 20 cas piégés simulés&nbsp;: même score partout. Cinq agents n'apportaient rien de plus, j'en ai donc gardé un seul. Ce test ne prouve pas que l'IA fait mieux que les règles, car les pièges suivaient les mêmes limites qu'elles. L'agent peut annuler une conclusion, jamais en créer une.</p><p>Python, Sentinel-2, agent LLM, Pydantic, DuckDB, MapLibre.</p></div></details>
+<details><summary>La côte en 2018</summary><div class="fond"><div class="plan" style="max-width:640px"><img src="cote-avant.jpg" width="1000" height="750" loading="lazy" onerror="this.parentNode.classList.add('vide')" alt="La même côte le 1er septembre 2018, avec la limite de la végétation en trait plein."><svg viewBox="0 0 1000 750" aria-hidden="true"><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#1b1e24" stroke-width="11"/><path d="M326 -60L320 -35L308 -9L310 16L324 40L332 63L326 85L338 107L331 130L318 153L353 172L344 198L348 223L344 248L377 270L346 298L337 324L339 349L369 371L363 397L363 422L367 447L371 472L374 497L390 520L385 546L375 572L378 597L394 620L393 645L394 670L386 696L380 722L390 746L403 770L400 795L405 818" fill="none" stroke="#fff" stroke-width="6"/></svg></div></div></details>
+</div>
+</div></section>
+
+<section class="projet" id="incognidoc"><div class="in">
+<h2>Incognidoc&nbsp;: cacher les données personnelles</h2>
+<p class="chapeau">Projet personnel.</p>
+<div class="deux">
+<dl class="trois">
+<div><dt>Le problème</dt><dd>Avant de partager un document avec une IA, mieux vaut retirer les noms, les adresses et les numéros.</dd></div>
+<div><dt>Mon rôle</dt><dd>J'ai créé un outil qui les repère sur l'ordinateur, sans rien envoyer en ligne.</dd></div>
+<div><dt>Résultat</dt><dd>On relit, on corrige, puis le texte masqué est vraiment effacé du PDF.</dd></div>
+<div><dt>Limite</dt><dd>Le modèle peut manquer une donnée, <mark class="c">d'où la relecture</mark>.</dd></div>
+</dl>
+<div>
+<p class="papier lettre">Madame <span class="noir" style="width:7ch" aria-hidden="true"></span><span class="cache">[masqué]</span>, née le <span class="noir" style="width:8ch" aria-hidden="true"></span><span class="cache">[masqué]</span>, habite au <span class="noir" style="width:11ch" aria-hidden="true"></span><span class="cache">[masqué]</span>. Elle demande un rendez-vous et peut être jointe au <span class="noir" style="width:6ch" aria-hidden="true"></span><span class="cache">[masqué]</span> ou à <span class="noir" style="width:9ch" aria-hidden="true"></span><span class="cache">[masqué]</span>.</p>
+<p class="source">Exemple avec une personne inventée.</p>
+<div class="liens">
+<a class="bt" href="https://github.com/igokmen0317/incognidoc">Code d'Incognidoc</a>
+<details><summary>Avant masquage</summary><div class="fond avant"><p>Madame <mark>Claire Morin</mark>, née le <mark>14&nbsp;mai 1988</mark>, habite au <mark>12&nbsp;rue des Tamaris</mark>. Elle demande un rendez-vous et peut être jointe au <mark>numéro fictif</mark> ou à <mark>claire@example.com</mark>.</p></div></details>
+<details><summary>Technique</summary><div class="fond"><p>Python, OpenAI Privacy Filter, PyMuPDF, pytest.</p></div></details>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="bloc" id="autres"><div class="in">
+<h2>Trois autres projets</h2>
+<ul class="autres">
+<li><div><h3>Veille réglementaire</h3><small>Logement social, juin 2026</small></div><p>Les nouveaux textes du Journal officiel sont collectés, analysés par un modèle local et signalés par email et Slack.</p></li>
+<li><div><h3>Cybersecurity-360</h3><small>Équipe de 4</small></div><p>Explorer les cyberattaques dans le monde&nbsp;: carte, tableau de bord et modèle de pertes financières.</p></li>
+<li><div><h3>Diabète Intelligent</h3><small>Équipe de 3</small></div><p>Un site de prédiction du diabète, avec comparaison de modèles et chatbot.</p></li>
+</ul>
+<div class="liens">
+<a class="bt" href="https://github.com/mhamlaoui/CyberSecurity360">Code de Cybersecurity-360</a>
+<details><summary>Technique</summary><div class="fond"><p>Veille&nbsp;: n8n, Python, LLM local, PostgreSQL.</p><p>Cybersecurity-360&nbsp;: Python, Flask, scikit-learn, Power BI.</p><p>Diabète Intelligent&nbsp;: préparation des données, pandas, scikit-learn, NLP.</p></div></details>
+</div>
+</div></section>
+
+<section class="bloc" id="parcours"><div class="in">
+<h2>Parcours</h2>
+<ul class="par">
+<li><b>Master Informatique, Ingénierie des Données</b><span>La Rochelle Université, 2026 à 2028</span></li>
+<li><b>Licence Informatique</b><span>La Rochelle Université, 2023 à 2026</span></li>
+<li><b>Langues</b><span>Français, turc courant, anglais B2</span></li>
+</ul>
+<details><summary>Voir les compétences</summary><div class="fond"><dl class="comp">
+<dt>Données</dt><dd>SQL, PostgreSQL, MongoDB, ETL, qualité des données</dd>
+<dt>Tableaux de bord</dt><dd>Power BI, DAX, Power Query, Excel, Plotly</dd>
+<dt>IA</dt><dd>LLM, RAG, agents, OCR, scikit-learn, PyTorch</dd>
+<dt>Outils</dt><dd>Python, FastAPI, Git, Docker, Linux</dd>
+</dl></div></details>
+</div></section>
+</main>
+
+<footer class="fin" id="contact"><div class="in">
+<h2>Un stage à me proposer&nbsp;?</h2>
+<p>Je suis disponible dès le 12&nbsp;avril 2027, avec une alternance possible en Master&nbsp;2 dès juillet.</p>
+<a class="mail" href="mailto:igokmen0317@gmail.com?subject=Proposition%20d'entretien">igokmen0317@gmail.com</a>
+<ul><li><a href="CV_Ilhan_Gokmen.pdf" download>Télécharger mon CV</a></li><li><a href="https://github.com/igokmen0317">GitHub</a></li></ul>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+// Onglets « Ma fiche » / « Essayer mon outil » (flèches, Début et Fin au clavier)
+const O=[$('o-fiche'),$('o-demo')],P=[$('fiche'),$('demo')];
+$('onglets').setAttribute('role','tablist');
+O.forEach((o,i)=>{o.setAttribute('role','tab');P[i].setAttribute('role','tabpanel');P[i].setAttribute('aria-labelledby',o.id)});
+const onglet=n=>O.forEach((o,i)=>{o.setAttribute('aria-selected',i===n);o.tabIndex=i===n?0:-1;P[i].hidden=i!==n});
+O.forEach((o,i)=>{o.onclick=()=>onglet(i);o.onkeydown=e=>{const n={ArrowRight:1-i,ArrowLeft:1-i,Home:0,End:1}[e.key];if(n===undefined)return;e.preventDefault();onglet(n);O[n].focus()}});
+const versDemo=()=>{onglet(1);$('accueil').scrollIntoView({behavior:'instant'});O[1].focus({preventScroll:true})};
+// Le lien reste une vraie ancre : Retour et Avancer marchent, l'onglet suit l'adresse
+addEventListener('hashchange',e=>{if(location.hash==='#demo')versDemo();else if(e.oldURL.endsWith('#demo'))onglet(0)});
+$('vers-demo').onclick=()=>{if(location.hash==='#demo')versDemo()};
+onglet(location.hash==='#demo'?1:0);
+document.documentElement.classList.add('pret');
+const B=[...$('choix').children],C=[...$('resultats').children];
+B.forEach((b,i)=>b.onclick=()=>B.forEach((x,j)=>{x.setAttribute('aria-pressed',i===j);C[j].hidden=i!==j}));
+}
+</script>
+</body>
+</html>
